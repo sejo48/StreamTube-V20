@@ -1,5 +1,314 @@
 [
   {
+    "tmdbId": 2774,
+    "tmdbType": "tv",
+    "tituloOriginal": "The Untouchables",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/j4F3iDMZp9QFOKmuVoLX0ivfLhz.jpg",
+    "year": "1959",
+    "fechaEstreno": "1959-10-15",
+    "rating": "8.1",
+    "votos": 144,
+    "runtime": "1h 0min",
+    "runtimeMin": 60,
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "generosTexto": "Drama, Crimen",
+    "clasificacion": "TV-PG",
+    "tagline": "",
+    "director": "Walter Grauman",
+    "guionistas": "",
+    "reparto": [
+      {
+        "nombre": "Robert Stack",
+        "personaje": "Eliot Ness",
+        "foto": "https://image.tmdb.org/t/p/w185/f1MchlCMVc4LDWEALsodZHPkbIu.jpg"
+      },
+      {
+        "nombre": "Nicholas Georgiade",
+        "personaje": "Enrico Rossi",
+        "foto": "https://image.tmdb.org/t/p/w185/rWU3HFiRcJ1hQuBbLdeH5wMuREo.jpg"
+      },
+      {
+        "nombre": "Steve London",
+        "personaje": "Jack Rossman",
+        "foto": "https://image.tmdb.org/t/p/w185/8V7mCqBEGIEPd42OMJKj7YsTm6b.jpg"
+      },
+      {
+        "nombre": "Paul Picerni",
+        "personaje": "Lee Hobson",
+        "foto": "https://image.tmdb.org/t/p/w185/hTLiKlGFmYesMM6PMHdtIG7GHCD.jpg"
+      },
+      {
+        "nombre": "Abel Fernandez",
+        "personaje": "William Youngfellow",
+        "foto": "https://image.tmdb.org/t/p/w185/uNMhE2DLBbpG0gFx5Z28rxphH4C.jpg"
+      },
+      {
+        "nombre": "Walter Winchell",
+        "personaje": "Narrator",
+        "foto": "https://image.tmdb.org/t/p/w185/8NzxRb4AojDNymrKvqvHCecM2Oc.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Desilu Productions, Langford Productions",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "chicago, illinois, prohibition era, nostalgic, 1930s, cheerful, sympathetic",
+    "similares": [
+      {
+        "titulo": "The Chicago Code",
+        "poster": "https://image.tmdb.org/t/p/w342/5yMn8xjqi3WKdDVAFKlt5YroX1m.jpg",
+        "year": "2011",
+        "rating": "7.6"
+      },
+      {
+        "titulo": "La Torre",
+        "poster": "https://image.tmdb.org/t/p/w342/9rRbvY0NcYvprgiPi0h9uun14U3.jpg",
+        "year": "2021",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Canción triste de Hill Street",
+        "poster": "https://image.tmdb.org/t/p/w342/w3ck59ERLzEATqRFe1Nd2ZMQvtZ.jpg",
+        "year": "1981",
+        "rating": "7.6"
+      },
+      {
+        "titulo": "Baretta",
+        "poster": "https://image.tmdb.org/t/p/w342/xayGSRT2GbcFTwNIqt6l355v29F.jpg",
+        "year": "1975",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Carl Weber's The Family Business",
+        "poster": "https://image.tmdb.org/t/p/w342/A1WwpjcFynFe52KyD4sUb29KUrZ.jpg",
+        "year": "2018",
+        "rating": "8.5"
+      },
+      {
+        "titulo": "T. J. Hooker",
+        "poster": "https://image.tmdb.org/t/p/w342/zcHUwD20mqMD4g8LKdpKD12QRhE.jpg",
+        "year": "1982",
+        "rating": "6.5"
+      }
+    ],
+    "homepage": "",
+    "creadores": [
+      "Quinn Martin"
+    ],
+    "numeroTemporadas": 4,
+    "numeroEpisodios": 118,
+    "temporadasTmdb": [
+      {
+        "air_date": "1959-04-20",
+        "episode_count": 1,
+        "id": 214897,
+        "name": "Especiales",
+        "overview": "The Scarface Mob es un largometraje estadounidense dirigido por Phil Karlson y protagonizado por Robert Stack. Consiste en los episodios piloto de la serie de televisión The Untouchables (1959) que originalmente se proyectó como una entrega de dos partes de Westinghouse Desilu Playhouse los días 20 y 27 de abril de 1959. Los episodios se cortaron y se lanzaron como una película independiente de la serie fuera de América en 1959 y dentro de los Estados Unidos en 1962.",
+        "poster_path": "/lCxMRReMEikOUBmTdlMJGOvwhuT.jpg",
+        "season_number": 0,
+        "vote_average": 0
+      },
+      {
+        "air_date": "1959-10-15",
+        "episode_count": 28,
+        "id": 69756,
+        "name": "Temporada 1",
+        "overview": "",
+        "poster_path": "/xloCHWz9gzi5OOzaySBRd1Fu1D.jpg",
+        "season_number": 1,
+        "vote_average": 8.6
+      },
+      {
+        "air_date": "1960-10-13",
+        "episode_count": 32,
+        "id": 83085,
+        "name": "Temporada 2",
+        "overview": "",
+        "poster_path": "/2tBi9AMfy49ExKCxkK1qm0wLbQf.jpg",
+        "season_number": 2,
+        "vote_average": 9.7
+      },
+      {
+        "air_date": "1961-10-12",
+        "episode_count": 28,
+        "id": 83086,
+        "name": "Temporada 3",
+        "overview": "",
+        "poster_path": "/43VnsFrlOgJ0Evoty7PWLMTYaoI.jpg",
+        "season_number": 3,
+        "vote_average": 9.6
+      },
+      {
+        "air_date": "1962-09-25",
+        "episode_count": 30,
+        "id": 83087,
+        "name": "Temporada 4",
+        "overview": "",
+        "poster_path": "/r8cM7hlYuYFHkxAOmgy3TVRF4zp.jpg",
+        "season_number": 4,
+        "vote_average": 9.4
+      }
+    ],
+    "tituloSerie": "Los Intocables",
+    "descripcion": "Los Intocables es un drama criminal estadounidense que se desarrolló entre 1959 y 1963 en ABC. Basado en las memorias del mismo nombre de Eliot Ness y Oscar Fraley, hizo ficción las experiencias de Ness como agente de la prohibición, luchando contra el crimen en Chicago en la década de 1930 con la ayuda de un equipo especial de agentes elegidos por su coraje e incorruptibilidad, apodado Los Intocables. El libro fue luego convertido en una película en 1987 por Brian De Palma, con un guión de David Mamet, y una segunda serie de televisión menos exitosa en 1993.\n\nUn drama criminal poderoso y contundente, Robert Stack gano un Emmy Award al Mejor Actor en una Serie Dramática en 1960 por Los Intocables.",
+    "imagen": "https://image.tmdb.org/t/p/w780/q9nAnlysnZv0jent6mL34YOA80w.jpg",
+    "codigo": null,
+    "qualityTag": "",
+    "temporadas": [
+      {
+        "numeroTemporada": 1,
+        "episodios": [
+          {
+            "tituloEpisodio": "Los Intocables 1×01 [4638596008682]",
+            "urlDrive": "https://drive.google.com/file/d/1B5tPZJ6NU9XvAVqWBzW3-F7_lM8rfiSX/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×02 [4638596139754]",
+            "urlDrive": "https://drive.google.com/file/d/1vjthNNY3eYjxl9Wwrso54ASFHHqOix7r/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×03 [4638596401898]",
+            "urlDrive": "https://drive.google.com/file/d/1lbpBB8uPE0wXnvvh2TvDKgh-7EbNhGP2/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×05 [4638596729578]",
+            "urlDrive": "https://drive.google.com/file/d/10d45JDGgUQoR5ZOuLnBRWr4_naqf8Qd2/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×06 [4638596991722]",
+            "urlDrive": "https://drive.google.com/file/d/1t5kDr-dtVLtpMXH74y8Qvu-kPE4ZG9uZ/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×09 [4638597450474]",
+            "urlDrive": "https://drive.google.com/file/d/13myT4C5GP_GQyjSEMb7nDEzAbsd3CSni/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×13 [4638598499050]",
+            "urlDrive": "https://drive.google.com/file/d/1o0tajM7oRmdmb0JMrUKqIeP_gw-TJaxp/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×14 [4638598695658]",
+            "urlDrive": "https://drive.google.com/file/d/1BQiMZnyUXF6p-VlvA697Dm_egcEh_RpR/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×15 [4638598957802]",
+            "urlDrive": "https://drive.google.com/file/d/1pxpvV-kJzF6XKo5ERs5FwDSuc4Bkj4ZH/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×16 [4638599154410]",
+            "urlDrive": "https://drive.google.com/file/d/1beYlsl46zV9OF21j9QhCBBbN4aVVVaZR/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×17 [4638599547626]",
+            "urlDrive": "https://drive.google.com/file/d/1MSJiraEUD34waQ_KLtxgucDIs49Dnfhr/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×19 [4638600006378]",
+            "urlDrive": "https://drive.google.com/file/d/1j6aM8zf9Y3rZjdAz-SrQO70HPoSHapk1/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×20 [4638600334058]",
+            "urlDrive": "https://drive.google.com/file/d/1bCZ0t8EZgSm8OvkJmlA2UCxvDFlTVzKN/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×25 [4638601775850]",
+            "urlDrive": "https://drive.google.com/file/d/1Fo5GU6qkAQvBUraf8zGywalncUDUvYb7/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 1×28 [4638602758890]",
+            "urlDrive": "https://drive.google.com/file/d/16xbhiEELlORoU2RRfO2a6ijU22JgTic9/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x01 La historia de Rusty Heller [4640089770730]",
+            "urlDrive": "https://drive.google.com/file/d/1mroTaeMUwIjR9xGo5kCuPLikOYlpMcQj/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x04 La historia de Waxey Gordon [4640091212522]",
+            "urlDrive": "https://drive.google.com/file/d/17f36clv1sBsYz1d7muAPHVItTM2PZQVQ/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x07 La banda purpura [4640091867882]",
+            "urlDrive": "https://drive.google.com/file/d/1m44Sf1zRTTN_LNy0B36wheLVluEo2Mi1/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x08 El beso de la muerte [4640093571818]",
+            "urlDrive": "https://drive.google.com/file/d/1x9lVpRhCJ1F_Gx0lBOTXk2HzPMaykjLq/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x11 La historia de Tommy Karpeles [4640092588778]",
+            "urlDrive": "https://drive.google.com/file/d/1CZAcd72RAKEc2YkO1KGnbsZIbYPZgjQ-/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x14 La obra maestra [4640322226922]",
+            "urlDrive": "https://drive.google.com/file/d/1xbG_8NNFDchMspNEf46fj6U7dQswoMhy/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x15 La organizacion [4640322489066]",
+            "urlDrive": "https://drive.google.com/file/d/1JODHSNVNoBIouIJPq4QVlhSrgUyQ2DtG/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x22 Muerte bajo el cristal (Español) [4640324651754]",
+            "urlDrive": "https://drive.google.com/file/d/1_h-vIDBfVsTZzUuzkHOrYs15wYtrhWhF/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x23 Testigos en peligro (Español) [4640324913898]",
+            "urlDrive": "https://drive.google.com/file/d/1dFzzd9Q5GUHukxQVztziotgJOx3ALN-r/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x27 Dominio total (Español) [4640326421226]",
+            "urlDrive": "https://drive.google.com/file/d/1nPe1Zs7q0OaihbI2ESiIC8e761XikPG9/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x28 La historia de Nero Rankin (Español) [4640327404266]",
+            "urlDrive": "https://drive.google.com/file/d/1QDGM2ihiXsHx4a0fIuVQQbi_cWgPHk7-/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 2x30 El rey del champan (Español) [4640327928554]",
+            "urlDrive": "https://drive.google.com/file/d/1bZVgqTitiyhx27Rd0sAaKDUHqx9EZOrr/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x01 El mediador [4640564054762]",
+            "urlDrive": "https://drive.google.com/file/d/1DmNWx5QF6SpeUnMr5RG6wTWRLwkkyUed/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x02 Doble juego [4640564382442]",
+            "urlDrive": "https://drive.google.com/file/d/1m6ZpywS5ycWBIXJz9XpgHKe_xIV30Ttj/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x03 El tunel de los horrores [4640564579050]",
+            "urlDrive": "https://drive.google.com/file/d/1Fc_A9_O149v61Sq8S5h5IfwJlMu28m7_/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x06 El abogado [4640565431018]",
+            "urlDrive": "https://drive.google.com/file/d/1P7yFymrR7XJ6RDU2r98UNwUU9yiQefpL/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x07 El rompecabezas [4640565758698]",
+            "urlDrive": "https://drive.google.com/file/d/1FMmPwUjcGdwbAY5KSGwXftFhLyZEY_kW/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x09 La ciudad sin nombre [4640566348522]",
+            "urlDrive": "https://drive.google.com/file/d/1v0hdsY_asZgXKFaZzFVHopKDRKp4JVBv/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x12 Un buen nombre [4640566938346]",
+            "urlDrive": "https://drive.google.com/file/d/14XM-9r8OKlH2SXM95tuyRzvE6G4TvAAJ/view"
+          },
+          {
+            "tituloEpisodio": "Los Intocables 3x19 Un elemento peligroso [4640571329258]",
+            "urlDrive": "https://drive.google.com/file/d/12WbgUwTKZXwWo3askO28RCqqQYPLwyS3/view"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "tmdbId": 2886,
     "tmdbType": "tv",
     "tituloOriginal": "Flipper",
