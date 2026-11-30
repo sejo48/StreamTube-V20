@@ -875,7 +875,7 @@
                         <div style={{ fontSize: '2.5rem', marginBottom: '8px' }}>🎬</div>
                         <h2 style={{ color: '#06b6d4', marginBottom: '8px', fontSize: '1.4rem', fontWeight: '800' }}>Contenido Premium</h2>
                         <p style={{ color: '#94a3b8', marginBottom: '16px', fontSize: '0.85rem', lineHeight: '1.5' }}>
-                            Para ver <strong style={{ color: '#fff' }}>películas, series, doramas y animados</strong> necesitas un acceso de pago vigente.<br/>
+                            Para ver <strong style={{ color: '#fff' }}>películas, series y animados</strong> necesitas un acceso de pago vigente.<br/>
                             La <strong style={{ color: '#22d3ee' }}>TV en vivo</strong> y la <strong style={{ color: '#22d3ee' }}>Radio HD</strong> siguen siendo gratis. 🎁
                         </p>
 
@@ -1450,7 +1450,6 @@
                 { id: 'movies2', icon: 'star', label: 'Estrenos 2026' },
                 { id: 'movies', icon: 'clapperboard', label: 'Películas' }, 
                 { id: 'seriesNew', icon: 'film', label: 'Series' }, { id: 'series', icon: 'film', label: 'Series retro' },
-                { id: 'doramas', icon: 'film', label: 'Doramas' },
                 { id: 'animados', icon: 'smile', label: 'Animados' },
                 { id: 'tv', icon: 'tv', label: 'TV' }, 
                 { id: 'radio', icon: 'radio', label: 'Radio HD' }, 
@@ -1641,7 +1640,7 @@
                             fetchSmart(URLS.TV, RAW_URLS.TV, false),
                             fetchSmart(URLS.SERIES, RAW_URLS.SERIES, true),
                             fetchSmart(URLS.ANIMADOS, RAW_URLS.ANIMADOS, true),
-                            fetchSmart(URLS.DORAMAS, RAW_URLS.DORAMAS, true),
+                            Promise.resolve([]),
                             fetchSmart(URLS.RADIOS, RAW_URLS.RADIOS, true),
                             fetchSmart(URLS.MOVIES, RAW_URLS.MOVIES, true),
                             fetchSmart(URLS.MOVIES2, RAW_URLS.MOVIES2, true),
@@ -2037,6 +2036,7 @@
 
 
             const handleTabClick = (tab) => {
+                if (!tab) return;
                 if (tab.id === activeTab) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
                 if (tab.id === 'home' && activeTab === 'home' && !loading) { lastHomeWake.current = Date.now(); setCatalogRefresh(value => value + 1); }
                 if (tab.id !== 'radio') { radioEngineRef.current?.stop(); setIsRadioPlaying(false); }
@@ -2158,7 +2158,7 @@
                                     <button aria-label="Cerrar menú" onClick={() => setShowMobileMoreMenu(false)} className="text-slate-400 hover:text-white"><Icon name="x" size={16}/></button>
                                 </div>
                                 <div className="grid grid-cols-2 gap-2">
-                                    {['christmas', 'tv', 'radio', 'favorites', 'seriesNew', 'series', 'doramas', 'animados', 'payments', 'devices'].map(id => navTabs.find(tab => tab.id === id)).map(tab => (
+                                    {['christmas', 'tv', 'radio', 'favorites', 'seriesNew', 'series', 'animados', 'payments', 'devices'].map(id => navTabs.find(tab => tab.id === id)).map(tab => (
                                         <button key={tab.id} data-section={tab.id} aria-current={activeTab === tab.id ? 'page' : undefined} onClick={() => handleTabClick(tab)} className={`box-more-option ${['seriesNew', 'series'].includes(tab.id) ? 'box-phone-primary-duplicate' : ''} ${['payments', 'devices'].includes(tab.id) ? 'col-span-2' : ''} p-3 rounded-2xl flex items-center gap-3 text-xs font-bold transition-all border ${activeTab === tab.id ? 'bg-cyan-500/20 text-cyan-400 border-cyan-500/40' : 'bg-black/40 text-slate-300 border-slate-800 hover:bg-white/5'}`}>
                                             <Icon name={tab.icon} size={18}/>
                                             <span>{tab.id === 'favorites' ? 'Favoritos' : tab.label}</span>
@@ -2647,7 +2647,6 @@
                                         <HomeShelf title="Películas para ti" items={content.movies} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'movies'))} />
                                         <HomeShelf title="Series" subtitle="Encuentra tu próxima historia." items={content.seriesNew} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'seriesNew'))} />
                                         <HomeShelf title="Series retro" subtitle="Vuelve a tus series favoritas." items={content.series} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'series'))} />
-                                        <HomeShelf title="Doramas" items={content.doramas} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'doramas'))} />
                                                         <HomeShelf title="Animados" items={content.animados} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'animados'))} />
                                         <HomeShelf title="Mi lista" items={favorites.filter(item => item.type !== 'tv' && item.type !== 'radio')} onPlay={handlePlay} favorites={favorites} tvFavorites={tvFavorites} onToggleFavorite={toggleFavorite} onExplore={() => handleTabClick(navTabs.find(tab => tab.id === 'favorites'))} />
                                         {content.tudum.length > 0 && <section className="home-shelf" aria-label="Próximamente"><div className="home-shelf-heading"><div className="home-shelf-title"><span className="home-shelf-mark" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="m5 17 12-12M5 5h12v12"/></svg></span><div><h2>Próximamente</h2><p>Avances y próximos lanzamientos.</p></div></div></div><div className="home-coming">{content.tudum.slice(0, 6).map((item, index) => <article key={item.title + index}><RobustImage src={item.image} alt={item.title} title={item.title} type="poster" loading="lazy"/><div><h3>{item.title}</h3><p>{item.releaseDate}</p><p>{item.genre}</p><button onClick={() => handlePlayNow({ title: item.title, description: item.synopsis, image: item.image, url: item.trailerUrl, type: 'movies' })}><Icon name="play" size={12} fill="currentColor"/>Ver tráiler</button></div></article>)}</div></section>}
@@ -2661,7 +2660,7 @@
                                         {loading ? (
                                             <div className="flex justify-center py-24"><div className="animate-spin rounded-full h-12 w-12 border-4 border-cyan-500 border-t-transparent shadow-[0_0_25px_#06b6d4]"></div></div>
                                         ) : displayedItems.length === 0 ? (
-                                            <div className="text-center py-24 text-slate-500 text-sm"><p>{activeTab === 'seriesNew' && !search ? 'Próximamente: nuevas series. Aún no hay publicaciones.' : activeTab === 'doramas' && !search ? 'Próximamente: películas y series asiáticas en Doramas.' : activeTab === 'christmas' && !search ? 'Aún no hay películas navideñas en el catálogo.' : 'No se encontraron resultados para tu búsqueda.'}</p></div>
+                                            <div className="text-center py-24 text-slate-500 text-sm"><p>{activeTab === 'seriesNew' && !search ? 'Próximamente: nuevas series. Aún no hay publicaciones.' : activeTab === 'christmas' && !search ? 'Aún no hay películas navideñas en el catálogo.' : 'No se encontraron resultados para tu búsqueda.'}</p></div>
                                         ) : (
                                             <div className="box-catalog-grid grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 sm:gap-5 animate-slide-up">
                                                 {displayedItems.map((item, i) => (<Card item={item} key={item.id || item.title || i} onClick={handlePlay} isFavorite={isItemFavorite(item)} onToggleFavorite={toggleFavorite} />))}

@@ -2,7 +2,7 @@
  'use strict';
  const $=id=>document.getElementById(id), fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  let section='new',page=0,query='',items=[],current=null,returnFocus=null,hls=null,media=null,loadToken=0,tap=null,busy=false,authorized=false;
- const size=24, catalogs={},paths={new:'peliculas2.json',movies:'peliculas.json',seriesNew:'series.json',series:'playlist.json',doramas:'doramas.json'},labels={new:'Estrenos',movies:'Películas',seriesNew:'Series',series:'Series retro',doramas:'Doramas'};
+ const size=24, catalogs={},paths={new:'peliculas2.json',movies:'peliculas.json',seriesNew:'series.json',series:'playlist.json'},labels={new:'Estrenos',movies:'Películas',seriesNew:'Series',series:'Series retro'};
  let detailItem=null,episodeFocus=null,seasonIndex=0,episodePage=0;
  const episodePageSize=12;
  function text(id,value){$(id).textContent=value||'';}
