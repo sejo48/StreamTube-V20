@@ -1,5 +1,999 @@
 [
   {
+    "titulo": "Viuda sabia",
+    "tituloOriginal": "The Wistful Widow of Wagon Gap",
+    "descripcion": "Chester Wooley y Duke Egan son unos vendedores ambulantes que realizan una escala en Wagon Gap, Montana, mientras se dirigen a California. Durante la escala, un criminal famoso, Fred Hawkins, es asesinado, y los dos son acusados ​​del crimen. Rápidamente son juzgados, condenados y sentenciados a morir en la horca. El jefe del comité de ciudadanos locales, Jim Simpson, recuerda una ley por la cual el vencedor en un duelo debe asumir la responsabilidad de las deudas y la familia del difunto. La ley impide la ejecución de los dos, pero ahora Chester es responsable de la viuda Hawkins y sus siete hijos...",
+    "imagen": "https://image.tmdb.org/t/p/w780/edzrpD23NGCEBaOG1Gjh7xtHej2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pIQwX8ZiWEluBKirJqCEryXg42l.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1Myj8swuV__DIEC-r2wLJxR3X6wItHm7h/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1947",
+    "fechaEstreno": "1947-10-08",
+    "rating": "6.2",
+    "votos": 20,
+    "runtime": "1h 18min",
+    "genres": [
+      "Comedia",
+      "Western"
+    ],
+    "generosTexto": "Comedia, Western",
+    "clasificacion": "NR",
+    "tagline": "",
+    "director": "Charles Barton",
+    "guionistas": "Robert Lees, John Grant, William Bowers",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Duke Egan",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Chester Wooley",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Marjorie Main",
+        "personaje": "Widow Hawkins",
+        "foto": "https://image.tmdb.org/t/p/w185/t6sY3EiBVYMcboUImwYlkQ7pMEk.jpg"
+      },
+      {
+        "nombre": "Audrey Young",
+        "personaje": "Juanita Hawkins",
+        "foto": "https://image.tmdb.org/t/p/w185/opQ4LGrL9KtEW86nxUOINcg1f8V.jpg"
+      },
+      {
+        "nombre": "George Cleveland",
+        "personaje": "Judge Benbow",
+        "foto": "https://image.tmdb.org/t/p/w185/xD8XBI4Va8HF6fpNpM2C2DHEL5w.jpg"
+      },
+      {
+        "nombre": "Gordon Jones",
+        "personaje": "Jake Frame",
+        "foto": "https://image.tmdb.org/t/p/w185/vlYafNbXGrVA8wARI11Nm0gIuYi.jpg"
+      },
+      {
+        "nombre": "William Ching",
+        "personaje": "Jim Simpson",
+        "foto": "https://image.tmdb.org/t/p/w185/noGb3EWltYBssnHFmpGbflokgsi.jpg"
+      },
+      {
+        "nombre": "Peter M. Thompson",
+        "personaje": "Phil",
+        "foto": "https://image.tmdb.org/t/p/w185/dbWu91QW7Ve6lzE6Yby4Mf69KgJ.jpg"
+      },
+      {
+        "nombre": "Bill Clauson",
+        "personaje": "Matt Hawkins",
+        "foto": ""
+      },
+      {
+        "nombre": "Billy O'Leary",
+        "personaje": "Billy Hawkins",
+        "foto": ""
+      },
+      {
+        "nombre": "Pamela Wells",
+        "personaje": "Sarah Hawkins",
+        "foto": ""
+      },
+      {
+        "nombre": "Jimmy Bates",
+        "personaje": "Jefferson Hawkins",
+        "foto": ""
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures, Universal International Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "sheriff, gambling, montana, mountain, slapstick comedy, salesman, black and white, photograph, courtship, hammock",
+    "similares": [
+      {
+        "titulo": "Los hermanos Marx en el oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/mS7mCsXEn2p8yFJCJZwWWEySM52.jpg",
+        "year": "1940",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Carry On Cowboy",
+        "poster": "https://image.tmdb.org/t/p/w342/22EXyio02raVcI6dt6X69NoxBSy.jpg",
+        "year": "1965",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Los más torpes del Oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/tuPOQ7JR5PD3tHSQ9a1gEFz8wO7.jpg",
+        "year": "1975",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Él y su enemiga",
+        "poster": "https://image.tmdb.org/t/p/w342/kpwz2cMFVThS3Mw9Kkphl2zGLko.jpg",
+        "year": "1944",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Laurel y Hardy en el Oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/pTYnwvsD4j5chX8MFgiwx9AzSXj.jpg",
+        "year": "1937",
+        "rating": "7.1"
+      },
+      {
+        "titulo": "Horizontes lejanos",
+        "poster": "https://image.tmdb.org/t/p/w342/vOK85SOoxeOc3efQia3GDjZIggv.jpg",
+        "year": "1952",
+        "rating": "7.0"
+      }
+    ],
+    "tmdbId": 33551,
+    "tmdbType": "movie",
+    "runtimeMin": 78,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Paseo en México",
+    "tituloOriginal": "Mexican Hayride",
+    "descripcion": "Joe Bascomb persigue al estafador Harry Lambert hasta la Ciudad de México, luego de que Harry aparentemente lo estafara en un negocio de acciones petrolíferas en los Estados Unidos. Harry es el agente artístico de la ex-novia de Joe, Mary, quien bajo el nombre de Montana se hace pasar por torera. Cuando Joe se encuentra con Harry en la plaza de toros, Mary está a punto de tirar su montera a la multitud donde el afortunado destinatario será proclamado 'embajador de buena voluntad' en la Semana del Amigo Americano, una festividad local que permite al ganador viajar por México durante una semana. En realidad Harry lo ha arreglado para que Mary arroje la montera a Gus Adamson, otro estafador, pero en vez de eso, Mary se la lanza enfurecida a Joe. Resulta que Joe ahora es el 'embajador de buena voluntad' pero, a su vez, también está siendo perseguido por las autoridades estadounidenses por participar en la estafa del petróleo...",
+    "imagen": "https://image.tmdb.org/t/p/w780/ulGgAg9mGms3ECQuxtyL0QHjcDT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hJgVNWOvX8v9iW6chbQaHSH2AiS.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1lK8gluwcdnnyejP7SazoeF1uE4515odI/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1948",
+    "fechaEstreno": "1948-12-27",
+    "rating": "6.1",
+    "votos": 15,
+    "runtime": "1h 18min",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "generosTexto": "Comedia, Romance",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Charles Barton",
+    "guionistas": "Oscar Brodney, John Grant",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Harry Lambert",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Joe Bascom / Harry Fish",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Virginia Grey",
+        "personaje": "Mary / Montana",
+        "foto": "https://image.tmdb.org/t/p/w185/ftyCI3XPJoGS75m3DFXOgOpw58z.jpg"
+      },
+      {
+        "nombre": "Luba Malina",
+        "personaje": "Dagmar",
+        "foto": "https://image.tmdb.org/t/p/w185/cxXdGRDBncqXxjHdy70oyiiToF8.jpg"
+      },
+      {
+        "nombre": "John Hubbard",
+        "personaje": "David Winthrop",
+        "foto": "https://image.tmdb.org/t/p/w185/oLfp3TZv2G8H26ohKJkjKGzG7cg.jpg"
+      },
+      {
+        "nombre": "Pedro de Cordoba",
+        "personaje": "Señor Martinez",
+        "foto": "https://image.tmdb.org/t/p/w185/2QXZzdaIkoYrCHXh7GRsGPqXM91.jpg"
+      },
+      {
+        "nombre": "Fritz Feld",
+        "personaje": "Professor Ganzmeyer",
+        "foto": "https://image.tmdb.org/t/p/w185/yVT0Gv9O4K9UHU8jBx8D01lZjYZ.jpg"
+      },
+      {
+        "nombre": "Tom Powers",
+        "personaje": "Ed Mason",
+        "foto": "https://image.tmdb.org/t/p/w185/Dril696LhsWrZMBjGqO1YUG2Md.jpg"
+      },
+      {
+        "nombre": "Pat Costello",
+        "personaje": "Tim Williams",
+        "foto": ""
+      },
+      {
+        "nombre": "Frank Fenton",
+        "personaje": "Gus Adamson",
+        "foto": "https://image.tmdb.org/t/p/w185/p7db2hAreSPMEBg0mId2XbyDw4k.jpg"
+      },
+      {
+        "nombre": "Chris-Pin Martin",
+        "personaje": "Mariachi Leader",
+        "foto": "https://image.tmdb.org/t/p/w185/v8oMgJCZqI3j5sbBDJ5prvfLT3d.jpg"
+      },
+      {
+        "nombre": "Sid Fields",
+        "personaje": "Reporter",
+        "foto": ""
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal International Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "dancing, mexico, bullfighting, musician, con man, based on play or musical, thief, black and white, swindle, silver mine",
+    "similares": [
+      {
+        "titulo": "Látigo",
+        "poster": "https://image.tmdb.org/t/p/w342/7y0VcugVL7Z2mpR499upjCOPwfr.jpg",
+        "year": "1971",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "El multimillonario",
+        "poster": "https://image.tmdb.org/t/p/w342/jK1BFvvu8JpOBW8ILT2vT8pcGCx.jpg",
+        "year": "1960",
+        "rating": "6.4"
+      },
+      {
+        "titulo": "Los hermanos Marx en el oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/mS7mCsXEn2p8yFJCJZwWWEySM52.jpg",
+        "year": "1940",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "¡Qué par de locos!",
+        "poster": "https://image.tmdb.org/t/p/w342/Acygmwu0OjdHURb6rkxUf3oLbiV.jpg",
+        "year": "1942",
+        "rating": "6.1"
+      },
+      {
+        "titulo": "El ídolo de Acapulco",
+        "poster": "https://image.tmdb.org/t/p/w342/plapMgwwgC75hD5fKskf9VyUxfW.jpg",
+        "year": "1963",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Bésame, Kate",
+        "poster": "https://image.tmdb.org/t/p/w342/4YbIoI8Fm3vpDZ3WuPaDwt1z1wh.jpg",
+        "year": "1953",
+        "rating": "6.6"
+      }
+    ],
+    "tmdbId": 31664,
+    "tmdbType": "movie",
+    "runtimeMin": 78,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Dos cabezudos",
+    "tituloOriginal": "Here Come the Co-Eds",
+    "descripcion": "Tres amigos, Oliver Quackenbush (Lou Costello), Molly McCarthy (Martha O'Driscoll), y su hermano Slats McCarthy (Bud Abbott) tienen un trabajo en el Salón Miramar como bailarines. Slats publica un artículo falso en el periódico local, con la ambición de Molly para recaudar fondos para asistir a Bixby Colegio. El decano de Bixby (Donald Cook) lee el artículo y le ofrece una beca. Ella está de acuerdo, pero solo si sus dos amigos pueden acompañarla, por lo que son contratados como vigilantes.",
+    "imagen": "https://image.tmdb.org/t/p/w780/x9UqzbJFpQyvo34CdDOAZtuudLO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/iiWXU5mO1m8mkd54PnD8D3A23GE.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1sqg8suhYMILHUYwzoltt9TAQGZNKatcW/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1945",
+    "fechaEstreno": "1945-02-02",
+    "rating": "5.9",
+    "votos": 29,
+    "runtime": "1h 30min",
+    "genres": [
+      "Comedia"
+    ],
+    "generosTexto": "Comedia",
+    "clasificacion": "NR",
+    "tagline": "",
+    "director": "Jean Yarbrough",
+    "guionistas": "Arthur T. Horman, John Grant",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Slats McCarthy",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Oliver Quackenbush",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Martha O'Driscoll",
+        "personaje": "Molly McCarthy",
+        "foto": "https://image.tmdb.org/t/p/w185/9qpbAIKWrQVDPAQm2V4UEX7yaae.jpg"
+      },
+      {
+        "nombre": "Peggy Ryan",
+        "personaje": "Patty Gayle",
+        "foto": "https://image.tmdb.org/t/p/w185/4AVB1gkMaZlSzsUIlw6OHYsGRS8.jpg"
+      },
+      {
+        "nombre": "Lon Chaney Jr.",
+        "personaje": "Johnson",
+        "foto": "https://image.tmdb.org/t/p/w185/4DHZ2jXQFbTuslsaOmrmrJ9HMMd.jpg"
+      },
+      {
+        "nombre": "Donald Cook",
+        "personaje": "Dean Larry Benson",
+        "foto": "https://image.tmdb.org/t/p/w185/i0AgYtBb3jyorw1YU3odb4P726d.jpg"
+      },
+      {
+        "nombre": "Charles Dingle",
+        "personaje": "Jonathan Kirkland",
+        "foto": "https://image.tmdb.org/t/p/w185/a1aaRMwtcu5tqpaBQeJLHQZs80v.jpg"
+      },
+      {
+        "nombre": "June Vincent",
+        "personaje": "Diane Kirkland",
+        "foto": "https://image.tmdb.org/t/p/w185/uBAv5zckQ9N4y39TkU274SmfIWY.jpg"
+      },
+      {
+        "nombre": "Evelyn Kaye Klein",
+        "personaje": "Evelyn and Her Magic Violin",
+        "foto": ""
+      },
+      {
+        "nombre": "Joe Kirk",
+        "personaje": "Honest Dan Murphy the Bookie",
+        "foto": "https://image.tmdb.org/t/p/w185/yMj2zEMkuhvf7MqvYsfuo9mJ3z0.jpg"
+      },
+      {
+        "nombre": "Richard Lane",
+        "personaje": "Near-Sighted Man at Ballroom",
+        "foto": "https://image.tmdb.org/t/p/w185/mzGnnilkdUC8Fzoq5z5GhhfV7yd.jpg"
+      },
+      {
+        "nombre": "Don Costello",
+        "personaje": "Diamond (uncredited)",
+        "foto": "https://image.tmdb.org/t/p/w185/nRyIO4RV19NVJFXPay3IJAN06u3.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "musical, slapstick comedy, black and white, bookie, betting, college sports, college life, women's college, song, college basketball, rigged outcome, caretakers, loan due, police car, all-woman orchestra, working class people, college campus, progressive educator",
+    "similares": [
+      {
+        "titulo": "Admitido",
+        "poster": "https://image.tmdb.org/t/p/w342/ed5W7iDp8BINUPw0bXPStxGxJOh.jpg",
+        "year": "2006",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Josie y las melódicas",
+        "poster": "https://image.tmdb.org/t/p/w342/lnQMg7BTIJ4ae4vXX5PVICyz8Ay.jpg",
+        "year": "2001",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Mistress America",
+        "poster": "https://image.tmdb.org/t/p/w342/w0V4M9nY9bjsoTKdaAYzL9gRpWY.jpg",
+        "year": "2015",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Los cuatro cocos",
+        "poster": "https://image.tmdb.org/t/p/w342/1cMbgdicI5F1Re0XKEWOwUR2SbU.jpg",
+        "year": "1929",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "The Girl Most Likely To...",
+        "poster": "https://image.tmdb.org/t/p/w342/1cgCUrEvonEhVenrSdj9laOa5zU.jpg",
+        "year": "1973",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "El terror de las chicas",
+        "poster": "https://image.tmdb.org/t/p/w342/qBY5c3fDEMxtZyhMwu5o2srGxIt.jpg",
+        "year": "1961",
+        "rating": "6.3"
+      }
+    ],
+    "tmdbId": 33482,
+    "tmdbType": "movie",
+    "runtimeMin": 90,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Galopa, muchacho",
+    "tituloOriginal": "Ride 'Em Cowboy",
+    "descripcion": "El mejor autor de novelas del oeste, Bronco Bob Mitchell, nunca ha puesto un pie en el oeste. Un artículo de prensa ha puesto de manifiesto este hecho a sus fans, y su imagen está sufriendo a causa de ello. Por ello decide lavar su imagen haciendo una aparición en un rodeo de caridad de Long Island. Mientras está montado en un caballo, un novillo se escapa y se lanza contra él. No sabiendo qué hacer, una vaquera, Anne Shaw, viene a su rescate y le salva la vida. Mientras tanto, Duke y Willoughby son vendedores de cacahuetes en el rodeo. No son muy buenos en su trabajo, y pronto causan estragos. En una de esas se esconden de su jefe en un vagón de ganado y de pronto se encuentran camino hacia el oeste...",
+    "imagen": "https://image.tmdb.org/t/p/original/qSHCuV8i7HSToW7Pl2HTUQfBL2u.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/69IxaU6cwV3vfm8aNMKt0fzF8Kc.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1SMCCSxIZXikp5H5BO8M3wRKaiVh3DSqT/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1942",
+    "fechaEstreno": "1942-02-13",
+    "rating": "5.9",
+    "votos": 30,
+    "runtime": "1h 26min",
+    "genres": [
+      "Comedia",
+      "Western"
+    ],
+    "generosTexto": "Comedia, Western",
+    "clasificacion": "NR",
+    "tagline": "",
+    "director": "Arthur Lubin",
+    "guionistas": "Edmund L. Hartmann, John Grant, True Boardman",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Duke",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Willoughby",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Dick Foran",
+        "personaje": "Bronco Bob Mitchell",
+        "foto": "https://image.tmdb.org/t/p/w185/aPw9QMtlx1SwRBTQdKuaziNrZyb.jpg"
+      },
+      {
+        "nombre": "Anne Gwynne",
+        "personaje": "Anne Shaw",
+        "foto": "https://image.tmdb.org/t/p/w185/7ECil4VwaSzPploc0iZDmGEOPP.jpg"
+      },
+      {
+        "nombre": "Johnny Mack Brown",
+        "personaje": "Alabam' Brewster",
+        "foto": "https://image.tmdb.org/t/p/w185/ybBL0QUDeYqwuDOenOl8N1ACaal.jpg"
+      },
+      {
+        "nombre": "Judd McMichael",
+        "personaje": "Tom",
+        "foto": ""
+      },
+      {
+        "nombre": "Ted McMichael",
+        "personaje": "Harry",
+        "foto": ""
+      },
+      {
+        "nombre": "Joe McMichael",
+        "personaje": "Dick",
+        "foto": ""
+      },
+      {
+        "nombre": "Mary Lou Cook",
+        "personaje": "Dotty Davis",
+        "foto": ""
+      },
+      {
+        "nombre": "Ella Fitzgerald",
+        "personaje": "Ruby",
+        "foto": "https://image.tmdb.org/t/p/w185/bW1jgUgstvv5Z1HvOQcxGE5874t.jpg"
+      },
+      {
+        "nombre": "Samuel S. Hinds",
+        "personaje": "Sam Shaw",
+        "foto": "https://image.tmdb.org/t/p/w185/uwUEvtPnO79him7Lf8lwQlVW78X.jpg"
+      },
+      {
+        "nombre": "Douglass Dumbrille",
+        "personaje": "Jake Rainwater",
+        "foto": "https://image.tmdb.org/t/p/w185/quJC1FBvSzwNuFCQhlzXINXa7ZS.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "chase, rodeo, musical, singing, black and white, cowboy, singing cowboy, bronco buster",
+    "similares": [
+      {
+        "titulo": "Los hermanos Marx en el oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/mS7mCsXEn2p8yFJCJZwWWEySM52.jpg",
+        "year": "1940",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "El rey de los cowboys",
+        "poster": "https://image.tmdb.org/t/p/w342/chZ6GbfTIKgD6nYmUKZScDAnIo8.jpg",
+        "year": "1925",
+        "rating": "6.9"
+      },
+      {
+        "titulo": "La mujer de fuego",
+        "poster": "https://image.tmdb.org/t/p/w342/tIl2E4ZOewI9e1urPAIYqLB8FRm.jpg",
+        "year": "1947",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Laurel y Hardy en el Oeste",
+        "poster": "https://image.tmdb.org/t/p/w342/pTYnwvsD4j5chX8MFgiwx9AzSXj.jpg",
+        "year": "1937",
+        "rating": "7.1"
+      },
+      {
+        "titulo": "¡Tres amigos!",
+        "poster": "https://image.tmdb.org/t/p/w342/rwwOz8ACJcy9WK8Z7hFw0C6yaXb.jpg",
+        "year": "1986",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Scooby-Doo! El conflicto de Shaggy",
+        "poster": "https://image.tmdb.org/t/p/w342/sVTwefYsZe8lDMcrZQc4GBWtYr5.jpg",
+        "year": "2017",
+        "rating": "7.7"
+      }
+    ],
+    "tmdbId": 33541,
+    "tmdbType": "movie",
+    "runtimeMin": 86,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Dos caraduras con suerte",
+    "tituloOriginal": "Pardon My Sarong",
+    "descripcion": "Tommy Layton, un joven aventurero, convence a los chóferes de un autobús, muy necesitados de dinero, para que le lleven desde Chicago a Los Ángeles. Una vez allí tiene la intención de participar en una regata en Hawai. Los conductores , Algy y Wellington, son perseguidos por un detective contratado por la propia empresa. Layton, ya en su yate, los rescata y los contrata como miembros de su tripulación para la regata. Camino de Hawai, se enfrentan a un huracán y terminan en una isla desierta.",
+    "imagen": "https://image.tmdb.org/t/p/w780/ycnM26srKaijvQNJa7cEkx1A9VG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1iWabp2ekWwPqTjTrDpkpztdYm5.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1npDp_LLpQU_aJlj_wQVRChtW3Rhsf1QU/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1942",
+    "fechaEstreno": "1942-08-07",
+    "rating": "6.4",
+    "votos": 31,
+    "runtime": "1h 24min",
+    "genres": [
+      "Comedia"
+    ],
+    "generosTexto": "Comedia",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Erle C. Kenton",
+    "guionistas": "Nat Perrin, John Grant, True Boardman",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Algernon 'Algy' Shaw",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Wellington Pflug, aka Moola",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Virginia Bruce",
+        "personaje": "Joan Marshall",
+        "foto": "https://image.tmdb.org/t/p/w185/9yUigFNOmafzbPHTU2WMvlRRHG3.jpg"
+      },
+      {
+        "nombre": "Robert Paige",
+        "personaje": "Tommy Layton",
+        "foto": "https://image.tmdb.org/t/p/w185/3ZwsxO24hm19O73gKIeJbYdbELJ.jpg"
+      },
+      {
+        "nombre": "Lionel Atwill",
+        "personaje": "Varnoff",
+        "foto": "https://image.tmdb.org/t/p/w185/2KFwXY3fsMWWyeTFxeU9GNnAIMc.jpg"
+      },
+      {
+        "nombre": "Leif Erickson",
+        "personaje": "Whaba",
+        "foto": "https://image.tmdb.org/t/p/w185/nu85lcj5KYc1CZkvmsciw2SGM1V.jpg"
+      },
+      {
+        "nombre": "Nan Wynn",
+        "personaje": "Luana",
+        "foto": "https://image.tmdb.org/t/p/w185/g393uP1DzdjgrwrgN2qdTCPpmJF.jpg"
+      },
+      {
+        "nombre": "William Demarest",
+        "personaje": "Detective Kendall",
+        "foto": "https://image.tmdb.org/t/p/w185/yNr9tzg17nMsrfxqriaWg7PEBlV.jpg"
+      },
+      {
+        "nombre": "Samuel S. Hinds",
+        "personaje": "Chief Kolua",
+        "foto": "https://image.tmdb.org/t/p/w185/uwUEvtPnO79him7Lf8lwQlVW78X.jpg"
+      },
+      {
+        "nombre": "Marie McDonald",
+        "personaje": "Ferna",
+        "foto": "https://image.tmdb.org/t/p/w185/bgwcuPH5kkIMlqHUiLRMGHlQTBt.jpg"
+      },
+      {
+        "nombre": "Janet Warren",
+        "personaje": "Amo",
+        "foto": "https://image.tmdb.org/t/p/w185/fSSTWEBAbAQKyzvO8c0IL7tMiQ.jpg"
+      },
+      {
+        "nombre": "Tip Tap & Toe",
+        "personaje": "Tip Tap and Toe",
+        "foto": ""
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures, Mayfair Productions Inc.",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "chicago, illinois, dancing, temple, gambling, kidnapping, gangster, shipwreck, nightclub, playboy, stranded, fugitive, los angeles, california, singing, black and white, archaeologist, jewel thief",
+    "similares": [
+      {
+        "titulo": "Connie y Carla",
+        "poster": "https://image.tmdb.org/t/p/w342/mR0K8S5s2c5uxpcevnVam17HFrh.jpg",
+        "year": "2004",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Un diamante al rojo vivo",
+        "poster": "https://image.tmdb.org/t/p/w342/sU0I0m3gC0C5Mv0Wuk1TdegFuGb.jpg",
+        "year": "1972",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "La cuadrilla de los once",
+        "poster": "https://image.tmdb.org/t/p/w342/wDJzbzmcv02ZqutDr2MwredPN0y.jpg",
+        "year": "1960",
+        "rating": "6.4"
+      },
+      {
+        "titulo": "4 Gangsters de Chicago",
+        "poster": "https://image.tmdb.org/t/p/w342/ojyOkJFEQpmpKKRKXmmUHIptWJD.jpg",
+        "year": "1964",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Bienvenidos a Collinwood",
+        "poster": "https://image.tmdb.org/t/p/w342/eR7IdWePomkLBR8Y9CxXlBir2jw.jpg",
+        "year": "2002",
+        "rating": "6.1"
+      },
+      {
+        "titulo": "Como viene, se va",
+        "poster": "https://image.tmdb.org/t/p/w342/4T7SkTBKU6slfNGUfVTLxPKaPuv.jpg",
+        "year": "1967",
+        "rating": "6.0"
+      }
+    ],
+    "tmdbId": 31523,
+    "tmdbType": "movie",
+    "runtimeMin": 84,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Abbott y Costello Contra el Asesino",
+    "tituloOriginal": "Bud Abbott and Lou Costello Meet the Killer, Boris Karloff",
+    "descripcion": "Abbot es un detective, y Costello el botones de un hotel. Cuando uno de los huéspedes, Amos Strickland, es asesinado, se descubre que todos tenían motivos para querer desear su muerte. Pero el principal sospechoso del crimen es Costello.",
+    "imagen": "https://image.tmdb.org/t/p/w780/qXUudFnk6Dw5hYYFjEhr4p3RYHv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gfaDcnvJ1odvZ1r7IMWgyGUBpyo.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1ylwk0KvZsKm3ASmUOrSBbpAqNTwM4oJs/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1949",
+    "fechaEstreno": "1949-05-26",
+    "rating": "6.6",
+    "votos": 61,
+    "runtime": "1h 24min",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Misterio"
+    ],
+    "generosTexto": "Comedia, Terror, Misterio",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Charles Barton",
+    "guionistas": "Hugh Wedlock Jr., Hugh Wedlock Jr., Howard Snyder",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Casey Edwards",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Freddie Phillips",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Boris Karloff",
+        "personaje": "Swami Talpur",
+        "foto": "https://image.tmdb.org/t/p/w185/fVi0QkiziavXB8HnWk5NzRcnCO1.jpg"
+      },
+      {
+        "nombre": "Lenore Aubert",
+        "personaje": "Angela Gordon",
+        "foto": "https://image.tmdb.org/t/p/w185/7Vqaq2JXhw2OMLbbJ0scOJO6VHK.jpg"
+      },
+      {
+        "nombre": "Gar Moore",
+        "personaje": "Jeff Wilson",
+        "foto": ""
+      },
+      {
+        "nombre": "Donna Martell",
+        "personaje": "Betty Crandall",
+        "foto": "https://image.tmdb.org/t/p/w185/plaFSZnwym7kxjMIYm5KxHyIE8C.jpg"
+      },
+      {
+        "nombre": "Alan Mowbray",
+        "personaje": "Melton",
+        "foto": "https://image.tmdb.org/t/p/w185/tKkLxKHzZLhu675x7ehZ3gq2DVC.jpg"
+      },
+      {
+        "nombre": "James Flavin",
+        "personaje": "Insp. Wellman",
+        "foto": "https://image.tmdb.org/t/p/w185/zF6D2GWaLx2TyRm4qDTqwCk6JWg.jpg"
+      },
+      {
+        "nombre": "Roland Winters",
+        "personaje": "T. Hanley Brooks",
+        "foto": "https://image.tmdb.org/t/p/w185/3dZQ2NzZwvgOVODs3WxmqrtfWU3.jpg"
+      },
+      {
+        "nombre": "Nicholas Joy",
+        "personaje": "Amos Strickland",
+        "foto": "https://image.tmdb.org/t/p/w185/3flrfpogDk6kf9thyWP7uHygIiI.jpg"
+      },
+      {
+        "nombre": "Mikel Conrad",
+        "personaje": "Sgt. Stone",
+        "foto": "https://image.tmdb.org/t/p/w185/q7Q1ViMYncOrX3uQ8WF34JluhJU.jpg"
+      },
+      {
+        "nombre": "Morgan Farley",
+        "personaje": "Gregory Milford",
+        "foto": "https://image.tmdb.org/t/p/w185/duhdbw2KGi4m8gf7CMV7YMsps6T.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal International Pictures",
+    "presupuesto": 686000,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "hotel, blackmail, attempted murder, slapstick comedy, femme fatale, cross dressing, black and white, screwball comedy, hypnotism, murder investigation, elevator, murder plot, murder spree, costumed killer, murder mystery parody",
+    "similares": [
+      {
+        "titulo": "El juego de la sospecha (Cluedo)",
+        "poster": "https://image.tmdb.org/t/p/w342/vhrmZCkFkg2rtn7laiFzqwyVxky.jpg",
+        "year": "1985",
+        "rating": "7.2"
+      },
+      {
+        "titulo": "La trampa de la muerte",
+        "poster": "https://image.tmdb.org/t/p/w342/d2t1VLXNHhpyTC2fqlfZOBEzn1A.jpg",
+        "year": "1982",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "La ruleta de la muerte",
+        "poster": "https://image.tmdb.org/t/p/w342/ycSVDOumXML8gWkiiwevjFg5hvc.jpg",
+        "year": "1947",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Abbott y Costello Contra la Momia",
+        "poster": "https://image.tmdb.org/t/p/w342/sMW2cKK4RBMgN9xDHY4utzOYWxn.jpg",
+        "year": "1955",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "La mujer fantasma",
+        "poster": "https://image.tmdb.org/t/p/w342/cHYAcdqqQYPFfjMNnJ3YcOAPCG7.jpg",
+        "year": "1941",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "¡Agárrame ese fantasma!",
+        "poster": "https://image.tmdb.org/t/p/w342/pYI4gJvYt0zPdALsFcLxFMhuUBk.jpg",
+        "year": "1941",
+        "rating": "6.8"
+      }
+    ],
+    "tmdbId": 33477,
+    "tmdbType": "movie",
+    "runtimeMin": 84,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Abbott y Costello Contra el Hombre Invisible",
+    "tituloOriginal": "Bud Abbott and Lou Costello Meet the Invisible Man",
+    "descripcion": "Abbott y Costello son dos detectives que reciben en su despacho a su primer cliente: un boxeador llamado Tommy Nelson acusado injustamente de haber matado a su mánager; un crimen que Tommy dice no haber cometido. Acompañado de los dos detectives, el púgil visita a un doctor, que le inyecta el suero de la invisibilidad, para que así pueda demostrar su inocencia",
+    "imagen": "https://image.tmdb.org/t/p/w780/qNsAGXUy2j3pyCc72YntENPUdef.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5pXhfTMklUEKVtDt6EIUKcEqtSx.jpg",
+    "urlDrive": "https://drive.google.com/file/d/18YeTJQjloTgSwSbAvucvpoKYRsuZ4hAb/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1951",
+    "fechaEstreno": "1951-03-14",
+    "rating": "6.3",
+    "votos": 123,
+    "runtime": "1h 23min",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "generosTexto": "Terror, Comedia, Ciencia ficción",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Charles Lamont",
+    "guionistas": "Robert Lees, Frederic I. Rinaldo, John Grant",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Bud Alexander",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Lou Francis",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Nancy Guild",
+        "personaje": "Helen Gray",
+        "foto": "https://image.tmdb.org/t/p/w185/nff1dy51zKf5CCUj55o1NGX9bRI.jpg"
+      },
+      {
+        "nombre": "Arthur Franz",
+        "personaje": "Tommy Nelson",
+        "foto": "https://image.tmdb.org/t/p/w185/fvqixexCQT6y7lF27doLuV7rCwM.jpg"
+      },
+      {
+        "nombre": "Adele Jergens",
+        "personaje": "Boots Marsden",
+        "foto": "https://image.tmdb.org/t/p/w185/srZrLOQkj9ragSqmhVxnSTdGZAv.jpg"
+      },
+      {
+        "nombre": "Sheldon Leonard",
+        "personaje": "Boots Morgan",
+        "foto": "https://image.tmdb.org/t/p/w185/eNJbTTD9NOQNdXS5TBAkm5Iq9v0.jpg"
+      },
+      {
+        "nombre": "William Frawley",
+        "personaje": "Det. Roberts",
+        "foto": "https://image.tmdb.org/t/p/w185/mPCnAsN2GbBoLl34nrviZ4aCCe1.jpg"
+      },
+      {
+        "nombre": "Gavin Muir",
+        "personaje": "Dr. Philip Gray",
+        "foto": "https://image.tmdb.org/t/p/w185/lBkxX5yy7Dj5VwzbLB3i6243i82.jpg"
+      },
+      {
+        "nombre": "Sam Balter",
+        "personaje": "Radio Announcer",
+        "foto": ""
+      },
+      {
+        "nombre": "John Daheim",
+        "personaje": "Rocky Hanlon",
+        "foto": "https://image.tmdb.org/t/p/w185/ci3PxMl0yKHurPcrMo79vBFrw21.jpg"
+      },
+      {
+        "nombre": "Walter F. Appler",
+        "personaje": "Professor Dugan (uncredited)",
+        "foto": ""
+      },
+      {
+        "nombre": "Bobby Barber",
+        "personaje": "Sneaky (uncredited)",
+        "foto": "https://image.tmdb.org/t/p/w185/hshe0L8zSxTEUuN1SPHRRoeOmSb.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures",
+    "presupuesto": 627000,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "gambling, gangster, mad scientist, sequel, slapstick comedy, revenge, mobster, horror spoof, black and white, scientist, invisible, police detective, guinea pig, invisible person, invisibility, boxing",
+    "similares": [
+      {
+        "titulo": "El hombre invisible vuelve",
+        "poster": "https://image.tmdb.org/t/p/w342/zc311kC4gXMP6wNZ3COlP1RAMGF.jpg",
+        "year": "1940",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Abbott y Costello contra el Dr. Jekyll y Mr. Hyde",
+        "poster": "https://image.tmdb.org/t/p/w342/bRsn8H6X5bxX1YXu9hHIExSSwHa.jpg",
+        "year": "1953",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Flint, agente secreto",
+        "poster": "https://image.tmdb.org/t/p/w342/fMLtdONmIO588yHcKsbKgfYSHtW.jpg",
+        "year": "1966",
+        "rating": "6.4"
+      },
+      {
+        "titulo": "Meteor Man",
+        "poster": "https://image.tmdb.org/t/p/w342/d30mZVOrY8n5KCvwaPkiQEFv1tc.jpg",
+        "year": "1993",
+        "rating": "5.8"
+      },
+      {
+        "titulo": "El hombre invisible",
+        "poster": "https://image.tmdb.org/t/p/w342/cGpe9dIdab3EJjzzbx4myi6abg7.jpg",
+        "year": "1933",
+        "rating": "7.5"
+      },
+      {
+        "titulo": "Mutantes, el regreso. Volumen 2",
+        "poster": "https://image.tmdb.org/t/p/w342/2YC1JNgGGHrCXDT83UCpdcWLFmV.jpg",
+        "year": "2017",
+        "rating": "6.5"
+      }
+    ],
+    "tmdbId": 33475,
+    "tmdbType": "movie",
+    "runtimeMin": 83,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
     "titulo": "Fast & Furious: Hobbs & Shaw",
     "tituloOriginal": "Fast & Furious Presents: Hobbs & Shaw",
     "descripcion": "Desde que Hobbs, agente del Servicio de Seguridad Diplomática de Estados Unidos, y el británico Shaw, proscrito sin ley, se enfrentaron por primera vez, solo han intercambiado bofetadas y malas palabras. Pero cuando las despiadadas acciones de Brixton, un anarquista cibergenéticamente mejorado, amenazan el futuro de la humanidad, ambos se unen para derrotarlo.",
@@ -993,6 +1987,147 @@
     "tmdbId": 82992,
     "tmdbType": "movie",
     "runtimeMin": 131,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Hit the Ice",
+    "tituloOriginal": "Hit the Ice",
+    "descripcion": "",
+    "imagen": "https://image.tmdb.org/t/p/original/pOhWtUrxM4XgaEuvZtk4MuSyQBe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/l5erPPTVBpRBp2TmdhhSZa8ERFS.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1qLECiP-RSLRPRRfHBgC1DMc6B949l5fd/view?usp=sharing&t=3.929",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "1943",
+    "fechaEstreno": "1943-06-02",
+    "rating": "6.1",
+    "votos": 32,
+    "runtime": "1h 22min",
+    "genres": [
+      "Comedia"
+    ],
+    "generosTexto": "Comedia",
+    "clasificacion": "NR",
+    "tagline": "",
+    "director": "Charles Lamont",
+    "guionistas": "Frederic I. Rinaldo, John Grant, Robert Lees",
+    "reparto": [
+      {
+        "nombre": "Bud Abbott",
+        "personaje": "Flash Fulton",
+        "foto": "https://image.tmdb.org/t/p/w185/1YVYZE3KcG6StWW9RC8GmrafzeC.jpg"
+      },
+      {
+        "nombre": "Lou Costello",
+        "personaje": "Weejie 'Tubby' McCoy",
+        "foto": "https://image.tmdb.org/t/p/w185/xG5RGJC0IbA56QlBGcgibyfkWIQ.jpg"
+      },
+      {
+        "nombre": "Ginny Simms",
+        "personaje": "Marcia Manning",
+        "foto": "https://image.tmdb.org/t/p/w185/lnCixYivzs4B8KeDCcIrHQCVMk0.jpg"
+      },
+      {
+        "nombre": "Patric Knowles",
+        "personaje": "Dr. William 'Bill' Burns",
+        "foto": "https://image.tmdb.org/t/p/w185/4X3rTHSrPXO4iZ6o0ibcQNV2AIW.jpg"
+      },
+      {
+        "nombre": "Elyse Knox",
+        "personaje": "Peggy Osborne",
+        "foto": "https://image.tmdb.org/t/p/w185/1o7hB6b8imhqTqGWJy5M9Mr1JjT.jpg"
+      },
+      {
+        "nombre": "Joe Sawyer",
+        "personaje": "Buster",
+        "foto": "https://image.tmdb.org/t/p/w185/ct5dfzO05LnrJ4EBANBK2y8FPGN.jpg"
+      },
+      {
+        "nombre": "Marc Lawrence",
+        "personaje": "Phil",
+        "foto": "https://image.tmdb.org/t/p/w185/exCnOfb7yD7VSppd32RA9K4TIWx.jpg"
+      },
+      {
+        "nombre": "Sheldon Leonard",
+        "personaje": "Harry 'Silky' Fellowsby",
+        "foto": "https://image.tmdb.org/t/p/w185/eNJbTTD9NOQNdXS5TBAkm5Iq9v0.jpg"
+      },
+      {
+        "nombre": "Johnny Long",
+        "personaje": "Orchestra Leader",
+        "foto": ""
+      },
+      {
+        "nombre": "Bobby Barber",
+        "personaje": "Candy Butcher (uncredited)",
+        "foto": "https://image.tmdb.org/t/p/w185/hshe0L8zSxTEUuN1SPHRRoeOmSb.jpg"
+      },
+      {
+        "nombre": "Hank Bell",
+        "personaje": "Sleigh Driver (uncredited)",
+        "foto": "https://image.tmdb.org/t/p/w185/kJrAa6i3IK9I3AyNUOCRzuLh13P.jpg"
+      },
+      {
+        "nombre": "Wade Boteler",
+        "personaje": "Train Conductor #2 (uncredited)",
+        "foto": "https://image.tmdb.org/t/p/w185/mPvA7aaDLlMl1qksm1z8KRsDZyV.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Universal Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "new york city, nurse, chase, ski jump, slapstick comedy, singing, black and white, train, skiing, train station",
+    "similares": [
+      {
+        "titulo": "Follón en el hospital",
+        "poster": "https://image.tmdb.org/t/p/w342/gJU1zThyVI8wd3QUPWLjjf4Lsgw.jpg",
+        "year": "1967",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Los vigilantes de Malibú: La nueva ola",
+        "poster": "https://image.tmdb.org/t/p/w342/7B1gSxMdgZCCJcMRgo65T5lByMw.jpg",
+        "year": "2020",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Aventuras en la nieve",
+        "poster": "https://image.tmdb.org/t/p/w342/aApbK10fRmHWCEJtnMFfIeTAayl.jpg",
+        "year": "1972",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "El terror de las chicas",
+        "poster": "https://image.tmdb.org/t/p/w342/qBY5c3fDEMxtZyhMwu5o2srGxIt.jpg",
+        "year": "1961",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Roba bien sin mirar a quién",
+        "poster": "https://image.tmdb.org/t/p/w342/i8cEsj9yJTSiD3DVeFiM0kgalog.jpg",
+        "year": "1977",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Loco por Anita",
+        "poster": "https://image.tmdb.org/t/p/w342/ke6oatnd9ukJmz1TGeb5Qnnw4x8.jpg",
+        "year": "1956",
+        "rating": "6.2"
+      }
+    ],
+    "tmdbId": 33484,
+    "tmdbType": "movie",
+    "runtimeMin": 82,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
