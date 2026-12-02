@@ -1,5 +1,846 @@
 [
   {
+    "titulo": "La caída de la ballena",
+    "tituloOriginal": "Whalefall",
+    "descripcion": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
+    "imagen": "https://image.tmdb.org/t/p/w780/sNxXmID2GZT4dvQNDbKdTkZPyl6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1OI0PnDy-3NEWS8resivd2nETbobpSa96/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-10-14",
+    "rating": "7.0",
+    "votos": 240,
+    "runtime": "1h 46min",
+    "genres": [
+      "Suspense"
+    ],
+    "generosTexto": "Suspense",
+    "clasificacion": "B",
+    "tagline": "Aguanta la respiración.",
+    "director": "Brian Duffield",
+    "guionistas": "Brian Duffield, Daniel Kraus",
+    "reparto": [
+      {
+        "nombre": "Austin Abrams",
+        "personaje": "Jay Gardiner",
+        "foto": "https://image.tmdb.org/t/p/w185/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+      },
+      {
+        "nombre": "Josh Brolin",
+        "personaje": "Mitt Gardiner",
+        "foto": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "nombre": "Elisabeth Shue",
+        "personaje": "Zara Gardiner",
+        "foto": "https://image.tmdb.org/t/p/w185/1pmjDSLvOuqKW1P2KRPlpFMeUFe.jpg"
+      },
+      {
+        "nombre": "John Ortiz",
+        "personaje": "Hewey",
+        "foto": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+      },
+      {
+        "nombre": "Jane Levy",
+        "personaje": "Eva Gardiner",
+        "foto": "https://image.tmdb.org/t/p/w185/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
+      },
+      {
+        "nombre": "Emily Rudd",
+        "personaje": "Nan Gardiner",
+        "foto": "https://image.tmdb.org/t/p/w185/vVl4ABlqUuh5n1M2B9AOOa9r6kV.jpg"
+      },
+      {
+        "nombre": "Kamy D. Bruder",
+        "personaje": "Whale Watcher Man",
+        "foto": "https://image.tmdb.org/t/p/w185/zClbeBZWyCogpRZz9zRQnBSl5X9.jpg"
+      },
+      {
+        "nombre": "Mark Meloro Jr.",
+        "personaje": "Whale Watcher Man",
+        "foto": ""
+      },
+      {
+        "nombre": "Sam Franich",
+        "personaje": "Jay at 10",
+        "foto": ""
+      },
+      {
+        "nombre": "Nicholas Gould",
+        "personaje": "US Coast Guard Petty Officer Third Class Whaley",
+        "foto": ""
+      },
+      {
+        "nombre": "Laurel Lane Bowen",
+        "personaje": "Cafe Patron",
+        "foto": ""
+      },
+      {
+        "nombre": "Sam Skolnik",
+        "personaje": "Employee",
+        "foto": "https://image.tmdb.org/t/p/w185/wTqS6v4AIa1X3T9bNv3dRhpZynW.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Imagine Entertainment, 20th Century Studios, Jurassic Party",
+    "presupuesto": 60000000,
+    "recaudacion": 39251917,
+    "trailerUrl": "https://www.youtube.com/watch?v=5webTf9wplE",
+    "coleccion": "",
+    "keywords": "race against time, california, based on novel or book, escape, ocean, whale, oxygen, search, death of father, survival, fear, eaten alive, coast, scuba diver, callous, embarrassed, sperm whale, survival thriller",
+    "similares": [
+      {
+        "titulo": "Orca, la ballena asesina",
+        "poster": "https://image.tmdb.org/t/p/w342/eBU74yq55Kyn6Fe0vnc0ICbozdz.jpg",
+        "year": "1977",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "En el corazón del mar",
+        "poster": "https://image.tmdb.org/t/p/w342/ajcrkYTl8p55LGXYfGzx4d5XIco.jpg",
+        "year": "2015",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Alerta roja: Neptuno hundido",
+        "poster": "https://image.tmdb.org/t/p/w342/7G5R5h71pVQfUcoUKwucf0vKzfl.jpg",
+        "year": "1978",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "La guerra de los mundos",
+        "poster": "https://image.tmdb.org/t/p/w342/qlgvS2InG3oU8GixavRq3t3A9H7.jpg",
+        "year": "2005",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Sin oxígeno",
+        "poster": "https://image.tmdb.org/t/p/w342/bgcf7lci3pwWSMgHNBlqDDQbyJJ.jpg",
+        "year": "2025",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Fall",
+        "poster": "https://image.tmdb.org/t/p/w342/aOidBN8Ch4LD6M9HyvDjTqM9fLF.jpg",
+        "year": "2022",
+        "rating": "7.2"
+      }
+    ],
+    "tmdbId": 1255833,
+    "tmdbType": "movie",
+    "runtimeMin": 106,
+    "homepage": "https://www.20thcenturystudios.com/movies/whalefall",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Aniquilación",
+    "tituloOriginal": "Onslaught",
+    "descripcion": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
+    "imagen": "https://image.tmdb.org/t/p/w780/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1JgGA7d_lc9eBS_iUasQXPlO0PoNOEdCA/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-09-02",
+    "rating": "5.8",
+    "votos": 180,
+    "runtime": "1h 32min",
+    "genres": [
+      "Acción",
+      "Terror",
+      "Suspense"
+    ],
+    "generosTexto": "Acción, Terror, Suspense",
+    "clasificacion": "C",
+    "tagline": "Desataron su arma más mortal sobre nosotros.",
+    "director": "Adam Wingard",
+    "guionistas": "Simon Barrett, Adam Wingard, Simon Barrett",
+    "reparto": [
+      {
+        "nombre": "Adria Arjona",
+        "personaje": "Celeste",
+        "foto": "https://image.tmdb.org/t/p/w185/hzu7OqTmNCT1xdCdmwBSf2yJvaO.jpg"
+      },
+      {
+        "nombre": "Dan Stevens",
+        "personaje": "Hans Kammler",
+        "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+      },
+      {
+        "nombre": "Eric Wareheim",
+        "personaje": "Kovacks",
+        "foto": "https://image.tmdb.org/t/p/w185/x9STTsfrnC7SnuHuRczPFbGi6xp.jpg"
+      },
+      {
+        "nombre": "Reginald VelJohnson",
+        "personaje": "Josiah",
+        "foto": "https://image.tmdb.org/t/p/w185/dZtIIOI0PpD3dmTVfUOWiQzOY28.jpg"
+      },
+      {
+        "nombre": "Michael Biehn",
+        "personaje": "Baylor",
+        "foto": "https://image.tmdb.org/t/p/w185/9oFLsADWQm2TvU8XzLIzBbjdMkU.jpg"
+      },
+      {
+        "nombre": "Blake Kennedy",
+        "personaje": "Daisy",
+        "foto": "https://image.tmdb.org/t/p/w185/uHyvjWY6oQ9gs9zzpcLYMS0nF9D.jpg"
+      },
+      {
+        "nombre": "Alex Pereira",
+        "personaje": "The Butcher",
+        "foto": "https://image.tmdb.org/t/p/w185/2CbbPCRIv0bTMvVBgOzo6PeWdMi.jpg"
+      },
+      {
+        "nombre": "Drew Starkey",
+        "personaje": "Cyrus",
+        "foto": "https://image.tmdb.org/t/p/w185/iUPJrhsqgvF6CydzGfRzJG0wLiF.jpg"
+      },
+      {
+        "nombre": "Rebecca Hall",
+        "personaje": "Hanna Kammler",
+        "foto": "https://image.tmdb.org/t/p/w185/coC58ANiDbqRIyle5zEl9QDektf.jpg"
+      },
+      {
+        "nombre": "Jacob Scipio",
+        "personaje": "Griffin",
+        "foto": "https://image.tmdb.org/t/p/w185/gcZSJy9LZ8DUDP480Q2K1OhL1Ct.jpg"
+      },
+      {
+        "nombre": "Leon M. Brown",
+        "personaje": "Larkin",
+        "foto": "https://image.tmdb.org/t/p/w185/dhdTmMZKkVygyuCE3CO3qXnyPcm.jpg"
+      },
+      {
+        "nombre": "Dave Campbell",
+        "personaje": "The Cockroach",
+        "foto": "https://image.tmdb.org/t/p/w185/yLoKRiuKHyhweLUxUD56AsnNdgj.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "A24, Ryder Picture Company, Lyrical Media, Breakaway Civilization, 828 Productions",
+    "presupuesto": 15000000,
+    "recaudacion": 3458655,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "gore, serial killer, super soldier, mercilessness, slasher, soldier, survival horror, military, government conspiracy, child protection, protective mother, death squads, mass slaughter, brutal violence, survival thriller",
+    "similares": [
+      {
+        "titulo": "La caza",
+        "poster": "https://image.tmdb.org/t/p/w342/5WCuPRfa0h8jMT4Iu2jIIQXqllM.jpg",
+        "year": "2020",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Espera hasta que se haga de noche",
+        "poster": "https://image.tmdb.org/t/p/w342/ca5mtCvUymCbwiOX0BobBzvQ98q.jpg",
+        "year": "2014",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Strange Darling",
+        "poster": "https://image.tmdb.org/t/p/w342/7UYnbgQLe2RUMCVKMboMhbXSffk.jpg",
+        "year": "2024",
+        "rating": "6.9"
+      },
+      {
+        "titulo": "Bloodline",
+        "poster": "https://image.tmdb.org/t/p/w342/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
+        "year": "2019",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Sniper: La última resistencia",
+        "poster": "https://image.tmdb.org/t/p/w342/iEscED4NZCHsbA5maY4jnd3Z7xh.jpg",
+        "year": "2025",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Spectral",
+        "poster": "https://image.tmdb.org/t/p/w342/5yprxs7ZyBr58RsTQJrKCVmqk8X.jpg",
+        "year": "2016",
+        "rating": "6.6"
+      }
+    ],
+    "tmdbId": 1284046,
+    "tmdbType": "movie",
+    "runtimeMin": 92,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Un toque de otro mundo",
+    "tituloOriginal": "Touch Me",
+    "descripcion": "Dos mejores amigos codependientes se vuelven adictos al toque de heroína de un narcisista alienígena que puede o no estar tratando de apoderarse del mundo.",
+    "imagen": "https://image.tmdb.org/t/p/w780/x7ODOAUIPvv0cUp1HNVUqYcYrw0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kQ3V85ke3LKA4dnww2tH42bsZfX.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1T08xguYRW2CE1fBPIfUiej3QZcGja_Xg/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-03-20",
+    "rating": "5.3",
+    "votos": 26,
+    "runtime": "1h 39min",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "generosTexto": "Comedia, Ciencia ficción, Terror",
+    "clasificacion": "",
+    "tagline": "\"Las banderas rojas no existen cuando estás enamorada de un extraterrestre\"",
+    "director": "Addison Heimann",
+    "guionistas": "Addison Heimann",
+    "reparto": [
+      {
+        "nombre": "Olivia Taylor Dudley",
+        "personaje": "Joey",
+        "foto": "https://image.tmdb.org/t/p/w185/aJi17dqIha844bxSyj5ql4HINvo.jpg"
+      },
+      {
+        "nombre": "Lou Taylor Pucci",
+        "personaje": "Brian",
+        "foto": "https://image.tmdb.org/t/p/w185/25lfbMJruSG5Kmv1zdKfMyrZWB9.jpg"
+      },
+      {
+        "nombre": "Jordan Gavaris",
+        "personaje": "Craig",
+        "foto": "https://image.tmdb.org/t/p/w185/ClIWbJx4T93QxRextCaEpMQVHS.jpg"
+      },
+      {
+        "nombre": "Marlene Forte",
+        "personaje": "Laura",
+        "foto": "https://image.tmdb.org/t/p/w185/qBhO3tT3VzF1bxUhw3ylmQsfTwP.jpg"
+      },
+      {
+        "nombre": "Paget Brewster",
+        "personaje": "Marge",
+        "foto": "https://image.tmdb.org/t/p/w185/nq9ZuGPvzyfS8dOuPWTQUw7Igxg.jpg"
+      },
+      {
+        "nombre": "Ashley Lauren Nedd",
+        "personaje": "Dr. Kelly",
+        "foto": ""
+      },
+      {
+        "nombre": "JJ Phillips",
+        "personaje": "Noah",
+        "foto": ""
+      },
+      {
+        "nombre": "Yumarie Morales",
+        "personaje": "Celeste",
+        "foto": "https://image.tmdb.org/t/p/w185/wayqCpuQJVR0Ps9cMr8cmGp2gfz.jpg"
+      },
+      {
+        "nombre": "Eli Lucas",
+        "personaje": "River",
+        "foto": ""
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Rustic Films, Growing Tree Films, Yellow Veil Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "alien, gay friend",
+    "similares": [
+      {
+        "titulo": "Asylum: Twisted Horror and Fantasy Tales",
+        "poster": "https://image.tmdb.org/t/p/w342/oxYKKAUkSrU7aJIUkf41ue7t26c.jpg",
+        "year": "2020",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Gatlopp",
+        "poster": "https://image.tmdb.org/t/p/w342/39h84nFtBfYd0iYm3C8Jo8naSII.jpg",
+        "year": "2022",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "Critters ¡Al ataque!",
+        "poster": "https://image.tmdb.org/t/p/w342/nQEMFZHU9pLuhu49piOUkqIeKlo.jpg",
+        "year": "2020",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Porno",
+        "poster": "https://image.tmdb.org/t/p/w342/cnmR5lXN8xLDvvtqMviuRaKavnU.jpg",
+        "year": "2019",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "Libros de sangre",
+        "poster": "https://image.tmdb.org/t/p/w342/vPZLR0duRDS27mOVFGoTYkH4MYx.jpg",
+        "year": "2020",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "El vengador tóxico IV: Ciudadano Toxie",
+        "poster": "https://image.tmdb.org/t/p/w342/dT9TjmI3ajlC37naax53DWvXsAF.jpg",
+        "year": "2001",
+        "rating": "6.0"
+      }
+    ],
+    "tmdbId": 1400763,
+    "tmdbType": "movie",
+    "runtimeMin": 99,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Mosquito Bowl: Un partido en plena guerra",
+    "tituloOriginal": "The Mosquito Bowl",
+    "descripcion": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+    "imagen": "https://image.tmdb.org/t/p/w780/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1ZNl1co9qdmcRPNBB5H069hvTBxrWjPli/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-10-29",
+    "rating": "7.5",
+    "votos": 155,
+    "runtime": "2h 9min",
+    "genres": [
+      "Bélica",
+      "Drama"
+    ],
+    "generosTexto": "Bélica, Drama",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Peter Berg",
+    "guionistas": "Peter Berg, Mark L. Smith",
+    "reparto": [
+      {
+        "nombre": "Nicholas Galitzine",
+        "personaje": "John McLaughry",
+        "foto": "https://image.tmdb.org/t/p/w185/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
+      },
+      {
+        "nombre": "Bill Skarsgård",
+        "personaje": "Bob Bauman",
+        "foto": "https://image.tmdb.org/t/p/w185/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
+      },
+      {
+        "nombre": "Ray Nicholson",
+        "personaje": "Tony Butkovich",
+        "foto": "https://image.tmdb.org/t/p/w185/f0MRbGIyTEJLJgHedJS8pRFhGn4.jpg"
+      },
+      {
+        "nombre": "Tom Francis",
+        "personaje": "Dave Schreiner",
+        "foto": "https://image.tmdb.org/t/p/w185/u2xOsPIwCUwyxuzeH5UMxLRJb0h.jpg"
+      },
+      {
+        "nombre": "Brent Comer",
+        "personaje": "George Murphy",
+        "foto": "https://image.tmdb.org/t/p/w185/keeByyry5lVOSxQWVByloTmTxvy.jpg"
+      },
+      {
+        "nombre": "Jack Ingram",
+        "personaje": "Wilson",
+        "foto": "https://image.tmdb.org/t/p/w185/34AmrSSpD10mtyZ3NUTYfC1J1Ln.jpg"
+      },
+      {
+        "nombre": "Ella Newton",
+        "personaje": "Jane",
+        "foto": "https://image.tmdb.org/t/p/w185/qu6BQ51nvSYW5gxY6QX1bdtQlzl.jpg"
+      },
+      {
+        "nombre": "Peter Berg",
+        "personaje": "General Buckner",
+        "foto": "https://image.tmdb.org/t/p/w185/1pR16H0zqRG49ns8cYykYpodgGF.jpg"
+      },
+      {
+        "nombre": "Dominic Bogart",
+        "personaje": "Sergeant Wilkes",
+        "foto": "https://image.tmdb.org/t/p/w185/dUb5kOCWVHIYmoAfMEGR3hunTiD.jpg"
+      },
+      {
+        "nombre": "Lola Bond",
+        "personaje": "Odette",
+        "foto": "https://image.tmdb.org/t/p/w185/bw2wRTutvnkp7hKWLgVfJUZjI3U.jpg"
+      },
+      {
+        "nombre": "Stacy Clausen",
+        "personaje": "Avery",
+        "foto": "https://image.tmdb.org/t/p/w185/8zwuEGXi26Yg9FQ29MntI5tWRk2.jpg"
+      },
+      {
+        "nombre": "Billy Smith",
+        "personaje": "Father Kelly",
+        "foto": "https://image.tmdb.org/t/p/w185/rLqpttBCFQvtINPPRpS1tMVENch.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Imagine Entertainment, Film 44",
+    "presupuesto": 30000000,
+    "recaudacion": 455000,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "based on novel or book, american football, world war ii, pearl harbor, marine corps, based on true story, okinawa, historical drama, 1940s, college american football, battle of okinawa, sports drama",
+    "similares": [
+      {
+        "titulo": "Doce huérfanos",
+        "poster": "https://image.tmdb.org/t/p/w342/70vyk5XzrHRPH9VfbEQxh9FIvE3.jpg",
+        "year": "2021",
+        "rating": "7.2"
+      },
+      {
+        "titulo": "La delgada línea roja",
+        "poster": "https://image.tmdb.org/t/p/w342/234oXaXKIcyXpWMMFISsZ94tas9.jpg",
+        "year": "1998",
+        "rating": "7.4"
+      },
+      {
+        "titulo": "Bat 21",
+        "poster": "https://image.tmdb.org/t/p/w342/tiwhsOX3zm9QGfdFK4IfrGvZWJj.jpg",
+        "year": "1988",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "The Yellow Birds",
+        "poster": "https://image.tmdb.org/t/p/w342/rSeZHcgmiNs6s5vfuIKHcQm84eA.jpg",
+        "year": "2018",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "Tora! Tora! Tora!",
+        "poster": "https://image.tmdb.org/t/p/w342/yYZW7AofHO3oXKBR51qChxySrK.jpg",
+        "year": "1970",
+        "rating": "7.2"
+      },
+      {
+        "titulo": "Zulú",
+        "poster": "https://image.tmdb.org/t/p/w342/9V7tl1kIb67ZPRRNlUdy3JvqEiA.jpg",
+        "year": "1964",
+        "rating": "7.4"
+      }
+    ],
+    "tmdbId": 1458300,
+    "tmdbType": "movie",
+    "runtimeMin": 129,
+    "homepage": "https://www.netflix.com/es/title/81661161",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Oscar Shaw",
+    "tituloOriginal": "Oscar Shaw",
+    "descripcion": "Tras retirarse de la policía, un implacable detective atormentado por la trágica pérdida de su mejor amigo emprende una peligrosa búsqueda de venganza, buscando la redención y luchando también por devolver la justicia a las calles que una vez juró proteger.",
+    "imagen": "https://image.tmdb.org/t/p/w780/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/diKBJ2kJHHfm4nmHTHhprBgfHIF.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1iCBjoQVL2F6mNYAL8a43jKwjZgYkeTvS/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-01-09",
+    "rating": "6.8",
+    "votos": 50,
+    "runtime": "1h 33min",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense",
+      "Western"
+    ],
+    "generosTexto": "Acción, Crimen, Suspense, Western",
+    "clasificacion": "16",
+    "tagline": "",
+    "director": "R. Ellis Frazier, Justin Nesbitt",
+    "guionistas": "Don Roff",
+    "reparto": [
+      {
+        "nombre": "Michael Jai White",
+        "personaje": "Oscar Shaw",
+        "foto": "https://image.tmdb.org/t/p/w185/YPoHYuzR37wFpPpwEXZYQlhLln.jpg"
+      },
+      {
+        "nombre": "Tyrese Gibson",
+        "personaje": "Ray Jay",
+        "foto": "https://image.tmdb.org/t/p/w185/jxoy4fbXNKFQtBdK73cLXEz3ufS.jpg"
+      },
+      {
+        "nombre": "Isaiah Washington",
+        "personaje": "Ernie",
+        "foto": "https://image.tmdb.org/t/p/w185/3yY5h1t7AKZpf4lfdSMwDQvCroQ.jpg"
+      },
+      {
+        "nombre": "Andrew C. English Jr.",
+        "personaje": "Tron",
+        "foto": "https://image.tmdb.org/t/p/w185/9PV40l67hhidhIxtLQCrQRf7yd3.jpg"
+      },
+      {
+        "nombre": "Cecile Cubiló",
+        "personaje": "Detective Nina Perez",
+        "foto": "https://image.tmdb.org/t/p/w185/9mQO51lWMoc2qC2SwXhtmXjTOwu.jpg"
+      },
+      {
+        "nombre": "Jeanette Josue",
+        "personaje": "Vanessa Shaw",
+        "foto": ""
+      },
+      {
+        "nombre": "Hiro Ortiz",
+        "personaje": "Soo Kwon",
+        "foto": ""
+      },
+      {
+        "nombre": "James Choi",
+        "personaje": "Jintao kwon",
+        "foto": ""
+      },
+      {
+        "nombre": "Rich Paul",
+        "personaje": "Chuck Ross",
+        "foto": "https://image.tmdb.org/t/p/w185/mL96WMIyiuPjXrzlrPdkUAmUvAF.jpg"
+      },
+      {
+        "nombre": "Vince Jolivette",
+        "personaje": "Commander Archer",
+        "foto": ""
+      },
+      {
+        "nombre": "Jabari Striblin",
+        "personaje": "Andre",
+        "foto": "https://image.tmdb.org/t/p/w185/vj58mhnK5TpTwzZ9R9eKoSjree8.jpg"
+      },
+      {
+        "nombre": "Kayo Terrell",
+        "personaje": "Slay",
+        "foto": ""
+      }
+    ],
+    "pais": "",
+    "idioma": "en",
+    "productoras": "",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "https://www.youtube.com/watch?v=hdl8BwpKWpU",
+    "coleccion": "Oscar Shaw Collection",
+    "keywords": "",
+    "similares": [
+      {
+        "titulo": "El asesino (War)",
+        "poster": "https://image.tmdb.org/t/p/w342/gg2XIPNeOu6MWw5FBnhQugZj5KU.jpg",
+        "year": "2007",
+        "rating": "6.4"
+      },
+      {
+        "titulo": "Ladrones de carretera",
+        "poster": "https://image.tmdb.org/t/p/w342/lw6D3Kil3Kz9qyaKYhC8SWctkOQ.jpg",
+        "year": "2025",
+        "rating": "7.5"
+      },
+      {
+        "titulo": "The System",
+        "poster": "https://image.tmdb.org/t/p/w342/6BZAYG6oooTLv72w9ePKvbpqDlj.jpg",
+        "year": "2022",
+        "rating": "7.3"
+      },
+      {
+        "titulo": "Absolución",
+        "poster": "https://image.tmdb.org/t/p/w342/26D1gPCZkDB94NHcIzK7vXJeXca.jpg",
+        "year": "2024",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "La captura",
+        "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+        "year": "2026",
+        "rating": "8.7"
+      },
+      {
+        "titulo": "El virtuoso",
+        "poster": "https://image.tmdb.org/t/p/w342/bhVAB3rdSRZjhy6rr5nPy274EIx.jpg",
+        "year": "2021",
+        "rating": "5.9"
+      }
+    ],
+    "tmdbId": 1601243,
+    "tmdbType": "movie",
+    "runtimeMin": 93,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Gungo y Los Juegos Cavernícolas",
+    "tituloOriginal": "Gungo y Los Juegos Cavernícolas",
+    "descripcion": "",
+    "imagen": "https://image.tmdb.org/t/p/w780/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1lzsL_OgmSkGVkYmuAXrX1RH5jXAEsy5M/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-09-03",
+    "rating": "9.0",
+    "votos": 22,
+    "runtime": "1h 28min",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Aventura"
+    ],
+    "generosTexto": "Animación, Comedia, Aventura",
+    "clasificacion": "A",
+    "tagline": "",
+    "director": "Gabriel Riva Palacio Alatriste, Rodolfo Riva Palacio Alatriste",
+    "guionistas": "",
+    "reparto": [
+      {
+        "nombre": "Ricky Limón",
+        "personaje": "Gungo (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/xYQiI4JDBE2pe9Ak1FU2W99Z53P.jpg"
+      },
+      {
+        "nombre": "Karen Torres",
+        "personaje": "Yahi (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/nnkgCKM76lSF1eYsGdnvDOHW1Ai.jpg"
+      },
+      {
+        "nombre": "Joaquín Cosío",
+        "personaje": "Krull (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/ijMo3fMyY4VL1xyIj6ytiJrzaw9.jpg"
+      },
+      {
+        "nombre": "Daniel Sosa",
+        "personaje": "Aysitú (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/3aDH9nLhuZJEpV0w8qZLHFLDlax.jpg"
+      },
+      {
+        "nombre": "Gabriel Riva Palacio Alatriste",
+        "personaje": "Ponk (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/f3XmlNp4O5stQ6ayFOkugScgOno.jpg"
+      },
+      {
+        "nombre": "Claudio Herrera",
+        "personaje": "Zug (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/O1OZUgGAuQOPKJVBRwbR3dgcG9.jpg"
+      },
+      {
+        "nombre": "Humberto Vélez",
+        "personaje": "Narizok (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/tWqoWVwf0nIibTLyCOi1U97xUFm.jpg"
+      },
+      {
+        "nombre": "Silvia Navarro",
+        "personaje": "Lana (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/tYkCV1MsqXtXZ7A9SnCwfuw1hU1.jpg"
+      },
+      {
+        "nombre": "Mario Filio",
+        "personaje": "Trompo (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/9s65TXUNyI92rC2s3rdykf7X4RA.jpg"
+      },
+      {
+        "nombre": "Raúl Aldana",
+        "personaje": "Cotton (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/qq5kBDUAsXKkV9rYG3zF4pjdxRr.jpg"
+      },
+      {
+        "nombre": "Miguel Burra",
+        "personaje": "Flunt (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/1GWR5XbarM6T7OqyMSpVV4lbVTu.jpg"
+      },
+      {
+        "nombre": "Noe Velázquez",
+        "personaje": "Rock (voice)",
+        "foto": ""
+      }
+    ],
+    "pais": "Mexico, Spain",
+    "idioma": "es",
+    "productoras": "3 Doubles Producciones, Huevocartoon Producciones",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "",
+    "similares": [
+      {
+        "titulo": "Perros árticos",
+        "poster": "https://image.tmdb.org/t/p/w342/5YHjyjd2N0ZXcnGuB8G1nIa6h9t.jpg",
+        "year": "2019",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Mascotas unidas",
+        "poster": "https://image.tmdb.org/t/p/w342/aLu16Bk5uJD7XyeWLDgrlugWQV8.jpg",
+        "year": "2019",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Un rescate de huevitos",
+        "poster": "https://image.tmdb.org/t/p/w342/72azVZArwRGSdTlQnLOSdLsyZJ7.jpg",
+        "year": "2021",
+        "rating": "7.9"
+      },
+      {
+        "titulo": "LEGO DC Super Heroes: Aquaman: la ira de Atlantis",
+        "poster": "https://image.tmdb.org/t/p/w342/5S6BbTIu18CLEHRDdNzCLzSKAMq.jpg",
+        "year": "2018",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Los Minions y sus amigos: Volumen 1",
+        "poster": "https://image.tmdb.org/t/p/w342/aJ41Lkz6zQ9kg6tyebXVNe9gnN5.jpg",
+        "year": "2022",
+        "rating": "7.0"
+      },
+      {
+        "titulo": "Tadeo Jones y La Lámpara Maravillosa",
+        "poster": "https://image.tmdb.org/t/p/w342/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg",
+        "year": "2026",
+        "rating": "8.3"
+      }
+    ],
+    "tmdbId": 1548369,
+    "tmdbType": "movie",
+    "runtimeMin": 88,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
     "titulo": "Territorio salvaje",
     "tituloOriginal": "The Get Out",
     "descripcion": "El dueño de un club nocturno está a punto de dejar atrás su peligroso pasado para volver a vivir con su novia. Cuando unos pistoleros enmascarados le roban y se ve acorralado por despiadados cárteles, llega un misterioso hombre interesado en comprar el negocio. Con el peligro acechándole por todos lados, deberá atravesar una mortífera red de engaños, poder y supervivencia, de la que escapar puede que ya no sea una opción.",
