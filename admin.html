@@ -3889,7 +3889,7 @@
                             setMovies(restore(m, 'peliculas.json')); setEstrenos(restore(est, 'peliculas2.json'));
                             setTudumList(restore(tud, 'tudum.json')); setSeries(restore(s, 'playlist.json'));
                             setChannels(BoxCatalog.restoreLocal(t, BoxCatalog.parseM3U(baseline['listaoficial.m3u']), 'tv'));
-                            setAnimados(restore(a, 'animados.json')); setRadios(restore(r, 'radios.json'));
+                            setAnimados(a.length ? restore(a, 'animados.json') : baseline['animados.json']); setRadios(restore(r, 'radios.json'));
                             setVideoteca(restore(v, 'videoteca.json'));
                             const localDoramas = localStorage.getItem('boxplay_admin_doramas');
                             setDoramas(localDoramas ? restore(JSON.parse(localDoramas), 'doramas.json') : baseline['doramas.json']);
