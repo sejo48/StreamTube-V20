@@ -1,19 +1,15 @@
 [
   {
-    "titulo": "(Ho Ho Ho) Santa Homer",
+    "tmdbId": 1399914,
+    "tmdbType": "movie",
     "tituloOriginal": "The Simpsons: O C'mon All Ye Faithful",
-    "descripcion": "Las cosas se tuercen cuando el famoso mentalista británico Derren Brown llega a Springfield, Homer es hipnotizado y se cree Santa Claus, lo que desata una festiva reacción en cadena.",
-    "imagen": "https://image.tmdb.org/t/p/w780/q4nny4lnjnLYzN10EvBBRsJComp.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/3kbWZFgcCx4YbKkKHvJDGh6ebsH.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1KTe3zh2ayoxUROrULvJt5gjt1zy4YO-8/view?usp=sharing",
-    "urlOkRu": "",
-    "codigo": null,
-    "qualityTag": "",
     "year": "2024",
     "fechaEstreno": "2024-12-16",
     "rating": "7.0",
     "votos": 103,
     "runtime": "45min",
+    "runtimeMin": 45,
     "genres": [
       "Animación",
       "Comedia"
@@ -131,32 +127,29 @@
         "rating": "6.2"
       }
     ],
-    "tmdbId": 1399914,
-    "tmdbType": "movie",
-    "runtimeMin": 45,
     "homepage": "https://www.disneyplus.com/es-es/movies/ho-ho-ho-santa-homer/2mKQBi8E2fjB",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-1399914"
-  },
-  {
-    "titulo": "Mickey y Minnie y el deseo de Navidad",
-    "tituloOriginal": "Mickey and Minnie Wish Upon a Christmas",
-    "descripcion": "Después de una serie de contratiempos, Mickey, Minnie y la pandilla se separan en todo el mundo y deben intentar regresar a Hot Dog Hills para la víspera de Navidad. Un misterioso y alegre extraño aparece para contarles sobre The Wishing Star, que podría ser el secreto para llevar a todos a casa a tiempo para celebrar juntos.",
-    "imagen": "https://image.tmdb.org/t/p/w780/5mNwP4NsJisqLKbKVlil3OaZNQI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8fW0wqB3a6dvIoIBduCKocZi58a.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1F0_RHTh7A2wkDaIfSb7bfGdXdRefL4us/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "(Ho Ho Ho) Santa Homer",
+    "descripcion": "Las cosas se tuercen cuando el famoso mentalista británico Derren Brown llega a Springfield, Homer es hipnotizado y se cree Santa Claus, lo que desata una festiva reacción en cadena.",
+    "imagen": "https://image.tmdb.org/t/p/w780/q4nny4lnjnLYzN10EvBBRsJComp.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1KTe3zh2ayoxUROrULvJt5gjt1zy4YO-8/view?usp=sharing"
+  },
+  {
+    "tmdbId": 864390,
+    "tmdbType": "movie",
+    "tituloOriginal": "Mickey and Minnie Wish Upon a Christmas",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8fW0wqB3a6dvIoIBduCKocZi58a.jpg",
     "year": "2021",
     "fechaEstreno": "2021-12-02",
     "rating": "7.0",
     "votos": 174,
     "runtime": "47min",
+    "runtimeMin": 47,
     "genres": [
       "Animación",
       "Película de TV",
@@ -266,32 +259,29 @@
         "rating": "6.6"
       }
     ],
-    "tmdbId": 864390,
-    "tmdbType": "movie",
-    "runtimeMin": 47,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-864390"
-  },
-  {
-    "titulo": "El deseo de Navidad de Ángela",
-    "tituloOriginal": "Angela's Christmas Wish",
-    "descripcion": "El padre de Ángela trabaja lejos, en Australia. Para cumplir su deseo de reunir a su familia a tiempo para Navidad, ella traza un plan.",
-    "imagen": "https://image.tmdb.org/t/p/w780/7f3SqkKMVYjpodmxOndnwz5oSMG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/eo6pahstCYRUm0Lk4MORmfCs2SH.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1WWUaoylIQx2RCA7BenWmdlv5RCjvYcRM/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Mickey y Minnie y el deseo de Navidad",
+    "descripcion": "Después de una serie de contratiempos, Mickey, Minnie y la pandilla se separan en todo el mundo y deben intentar regresar a Hot Dog Hills para la víspera de Navidad. Un misterioso y alegre extraño aparece para contarles sobre The Wishing Star, que podría ser el secreto para llevar a todos a casa a tiempo para celebrar juntos.",
+    "imagen": "https://image.tmdb.org/t/p/w780/5mNwP4NsJisqLKbKVlil3OaZNQI.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1F0_RHTh7A2wkDaIfSb7bfGdXdRefL4us/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 752455,
+    "tmdbType": "movie",
+    "tituloOriginal": "Angela's Christmas Wish",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eo6pahstCYRUm0Lk4MORmfCs2SH.jpg",
     "year": "2020",
     "fechaEstreno": "2020-01-01",
     "rating": "6.4",
     "votos": 117,
     "runtime": "48min",
+    "runtimeMin": 48,
     "genres": [
       "Animación",
       "Familia"
@@ -389,32 +379,29 @@
         "rating": "6.9"
       }
     ],
-    "tmdbId": 752455,
-    "tmdbType": "movie",
-    "runtimeMin": 48,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-752455"
-  },
-  {
-    "titulo": "Scrooge: Cuento de Navidad",
-    "tituloOriginal": "Scrooge: A Christmas Carol",
-    "descripcion": "En la víspera de Navidad, el egoísta y avaro Ebenezer Scrooge tiene una única y fría noche para afrontar su pasado (y cambiar el futuro) antes de que sea tarde.",
-    "imagen": "https://image.tmdb.org/t/p/w780/jqMEPeRCPJFAXE3ZqWv4eBrdCA4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wMNY6tU9WOUeAMRfqbCYwceOl9u.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1CBLgaCB6f85TSkZHRd-7uI8oMFfktJHV/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "El deseo de Navidad de Ángela",
+    "descripcion": "El padre de Ángela trabaja lejos, en Australia. Para cumplir su deseo de reunir a su familia a tiempo para Navidad, ella traza un plan.",
+    "imagen": "https://image.tmdb.org/t/p/w780/7f3SqkKMVYjpodmxOndnwz5oSMG.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1WWUaoylIQx2RCA7BenWmdlv5RCjvYcRM/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1001865,
+    "tmdbType": "movie",
+    "tituloOriginal": "Scrooge: A Christmas Carol",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wMNY6tU9WOUeAMRfqbCYwceOl9u.jpg",
     "year": "2022",
     "fechaEstreno": "2022-11-18",
     "rating": "6.8",
     "votos": 494,
     "runtime": "1h 37min",
+    "runtimeMin": 97,
     "genres": [
       "Animación",
       "Familia",
@@ -533,32 +520,29 @@
         "rating": "6.8"
       }
     ],
-    "tmdbId": 1001865,
-    "tmdbType": "movie",
-    "runtimeMin": 97,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-1001865"
-  },
-  {
-    "titulo": "Aquella Navidad",
-    "tituloOriginal": "That Christmas",
-    "descripcion": "Está siendo una Navidad inolvidable para los habitantes de Wellington-on-Sea, pero la peor tormenta de nieve de la historia altera los planes de todos... incluidos los de Papá Noel.",
-    "imagen": "https://image.tmdb.org/t/p/w780/4ADuaXSfhekuwxearn2D4fp6fLH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1rpyQcniNIJgsE0wKLOqPk2n7b7.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1gPrhKaQkF_NKBJ64gWf6OD3tyoqGcAk_/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Scrooge: Cuento de Navidad",
+    "descripcion": "En la víspera de Navidad, el egoísta y avaro Ebenezer Scrooge tiene una única y fría noche para afrontar su pasado (y cambiar el futuro) antes de que sea tarde.",
+    "imagen": "https://image.tmdb.org/t/p/w780/jqMEPeRCPJFAXE3ZqWv4eBrdCA4.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1CBLgaCB6f85TSkZHRd-7uI8oMFfktJHV/view?usp=sharing"
+  },
+  {
+    "tmdbId": 645757,
+    "tmdbType": "movie",
+    "tituloOriginal": "That Christmas",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1rpyQcniNIJgsE0wKLOqPk2n7b7.jpg",
     "year": "2024",
     "fechaEstreno": "2024-11-27",
     "rating": "7.1",
     "votos": 458,
     "runtime": "1h 35min",
+    "runtimeMin": 95,
     "genres": [
       "Animación",
       "Comedia",
@@ -679,32 +663,29 @@
         "rating": "6.5"
       }
     ],
-    "tmdbId": 645757,
-    "tmdbType": "movie",
-    "runtimeMin": 95,
     "homepage": "https://www.netflix.com/es/title/81309564",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-645757"
-  },
-  {
-    "titulo": "Pesadilla antes de Navidad",
-    "tituloOriginal": "The Nightmare Before Christmas",
-    "descripcion": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
-    "imagen": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1ZAwPhJtPh8DeZ7YuiXgzZeJW95NghmsV/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Aquella Navidad",
+    "descripcion": "Está siendo una Navidad inolvidable para los habitantes de Wellington-on-Sea, pero la peor tormenta de nieve de la historia altera los planes de todos... incluidos los de Papá Noel.",
+    "imagen": "https://image.tmdb.org/t/p/w780/4ADuaXSfhekuwxearn2D4fp6fLH.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1gPrhKaQkF_NKBJ64gWf6OD3tyoqGcAk_/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 9479,
+    "tmdbType": "movie",
+    "tituloOriginal": "The Nightmare Before Christmas",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
     "year": "1993",
     "fechaEstreno": "1993-10-09",
     "rating": "7.9",
     "votos": 10831,
     "runtime": "1h 15min",
+    "runtimeMin": 75,
     "genres": [
       "Fantasía",
       "Animación",
@@ -823,32 +804,29 @@
         "rating": "6.5"
       }
     ],
-    "tmdbId": 9479,
-    "tmdbType": "movie",
-    "runtimeMin": 75,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-9479"
-  },
-  {
-    "titulo": "Shreketefeliz Navidad",
-    "tituloOriginal": "Shrek the Halls",
-    "descripcion": "Justo cuando Shrek pensaba que, por fin, podría sentarse, relajarse en su ciénaga y disfrutar de su recién ampliada familia... llega la Navidad. Es Nochebuena y todo el mundo está feliz, excepto Shrek. En estas fechas, el ogro no es precisamente la viva imagen de la alegría. A pesar de todo y aunque sólo sea por Fiona y los bebés, intenta contagiarse del espíritu navideño y promete a su mujer una gran sorpresa navideña. Después del éxito de la tercera secuela de \"Shrek\", se estrenó en televisión esta producción de animación de media hora de duración que se centra en el gruñón ogro y su pandilla. Adaptada a la época navideña, la cinta contó con los mismos dobladores que en la saga cinematográfica: Mike Myers, Eddie Murphy y Cameron Díaz en la versión original; y las voces de Cruz y Raya en la española. El internacional Antonio Banderas realiza un doblete interpretando en ambos idiomas al carismático Gato con Botas.",
-    "imagen": "https://image.tmdb.org/t/p/w780/3G2Xs4lKCkhTcechHSu85o7auXr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5lUaKCo9ypmXbuVeZqKQ9gm8zk4.jpg",
-    "urlDrive": "https://drive.google.com/file/d/149vVOSrMMemx8sVHV77sotOdOxpZMP3v/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Pesadilla antes de Navidad",
+    "descripcion": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
+    "imagen": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1ZAwPhJtPh8DeZ7YuiXgzZeJW95NghmsV/view?usp=sharing"
+  },
+  {
+    "tmdbId": 13394,
+    "tmdbType": "movie",
+    "tituloOriginal": "Shrek the Halls",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5lUaKCo9ypmXbuVeZqKQ9gm8zk4.jpg",
     "year": "2007",
     "fechaEstreno": "2007-11-28",
     "rating": "6.4",
     "votos": 948,
     "runtime": "30min",
+    "runtimeMin": 30,
     "genres": [
       "Aventura",
       "Animación",
@@ -969,32 +947,29 @@
         "rating": "7.0"
       }
     ],
-    "tmdbId": 13394,
-    "tmdbType": "movie",
-    "runtimeMin": 30,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-13394"
-  },
-  {
-    "titulo": "¡Truco o trato Scooby-Doo!",
-    "tituloOriginal": "Trick or Treat Scooby-Doo!",
-    "descripcion": "¡Mystery Inc. ha descifrado el caso para superar todos los casos! Han rastreado a Coco Diablo, la cabeza de un notorio sindicato del crimen disfrazado. Con Coco y su gatito en prisión, Mystery Inc. piensa que finalmente podrán disfrutar de un descanso. ¡Equivocado! De repente, amenazantes fantasmas doppelgänger del equipo de Scooby y sus enemigos clásicos favoritos aparecen en Coolsville para amenazar Halloween. ¡Ahora depende de los niños entrometidos desenmascarar al último sinvergüenza y salvar Halloween!",
-    "imagen": "https://image.tmdb.org/t/p/w780/jQnGmbS8Pqukn0hM91Fv57TsodG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/zoL7dO6Uw8wOtkhfrwryevQudSK.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1DSQx0h4X6DK03Pf0RO3fMovO5bLNqIHn/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Shreketefeliz Navidad",
+    "descripcion": "Justo cuando Shrek pensaba que, por fin, podría sentarse, relajarse en su ciénaga y disfrutar de su recién ampliada familia... llega la Navidad. Es Nochebuena y todo el mundo está feliz, excepto Shrek. En estas fechas, el ogro no es precisamente la viva imagen de la alegría. A pesar de todo y aunque sólo sea por Fiona y los bebés, intenta contagiarse del espíritu navideño y promete a su mujer una gran sorpresa navideña. Después del éxito de la tercera secuela de \"Shrek\", se estrenó en televisión esta producción de animación de media hora de duración que se centra en el gruñón ogro y su pandilla. Adaptada a la época navideña, la cinta contó con los mismos dobladores que en la saga cinematográfica: Mike Myers, Eddie Murphy y Cameron Díaz en la versión original; y las voces de Cruz y Raya en la española. El internacional Antonio Banderas realiza un doblete interpretando en ambos idiomas al carismático Gato con Botas.",
+    "imagen": "https://image.tmdb.org/t/p/w780/3G2Xs4lKCkhTcechHSu85o7auXr.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/149vVOSrMMemx8sVHV77sotOdOxpZMP3v/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1015724,
+    "tmdbType": "movie",
+    "tituloOriginal": "Trick or Treat Scooby-Doo!",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zoL7dO6Uw8wOtkhfrwryevQudSK.jpg",
     "year": "2022",
     "fechaEstreno": "2022-10-04",
     "rating": "6.9",
     "votos": 221,
     "runtime": "1h 17min",
+    "runtimeMin": 77,
     "genres": [
       "Misterio",
       "Animación",
@@ -1114,31 +1089,29 @@
         "rating": "6.3"
       }
     ],
-    "tmdbId": 1015724,
-    "tmdbType": "movie",
-    "runtimeMin": 77,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-1015724"
-  },
-  {
-    "titulo": "¡Scooby-Doo! Conoce a Agallas, el perro cobarde",
-    "tituloOriginal": "Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog",
-    "descripcion": "Scooby-Doo y sus amigos encuentran un objeto extraño en medio de Nowhere, Kansas, la ciudad natal de Agallas y sus dueños, Eustaquio y Muriel.",
-    "imagen": "https://image.tmdb.org/t/p/w780/g9cyiDTw5SQhbI7SRDjBUMr14kV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/26LIw3oKGPUEGUpb8AXZ64dZZt8.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1mQ-0LNi4iXIneRpGB3OPjlEPi87sJo8H/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "¡Truco o trato Scooby-Doo!",
+    "descripcion": "¡Mystery Inc. ha descifrado el caso para superar todos los casos! Han rastreado a Coco Diablo, la cabeza de un notorio sindicato del crimen disfrazado. Con Coco y su gatito en prisión, Mystery Inc. piensa que finalmente podrán disfrutar de un descanso. ¡Equivocado! De repente, amenazantes fantasmas doppelgänger del equipo de Scooby y sus enemigos clásicos favoritos aparecen en Coolsville para amenazar Halloween. ¡Ahora depende de los niños entrometidos desenmascarar al último sinvergüenza y salvar Halloween!",
+    "imagen": "https://image.tmdb.org/t/p/w780/jQnGmbS8Pqukn0hM91Fv57TsodG.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1DSQx0h4X6DK03Pf0RO3fMovO5bLNqIHn/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 843906,
+    "tmdbType": "movie",
+    "tituloOriginal": "Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/26LIw3oKGPUEGUpb8AXZ64dZZt8.jpg",
     "year": "2025",
     "fechaEstreno": "2025-08-04",
     "rating": "5.8",
     "votos": 18,
     "runtime": "1h 18min",
+    "runtimeMin": 78,
     "genres": [
       "Animación",
       "Misterio"
@@ -1246,31 +1219,29 @@
         "rating": "7.1"
       }
     ],
-    "tmdbId": 843906,
-    "tmdbType": "movie",
-    "runtimeMin": 78,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-843906"
-  },
-  {
-    "titulo": "¡Feliz Halloween, Scooby Doo!",
-    "tituloOriginal": "Happy Halloween, Scooby-Doo!",
-    "descripcion": "Con toda clase de monstruos falsos y montones de caramelos por doquier, Halloween es un paraíso para los amantes de la comida. Este año, sin embargo, su fiesta por excelencia se transforma en una pesadilla a causa de un huerto de calabazas que ha sido infectado por un extraño flujo tóxico, generando un ejército imparable de \"jack-o-lanterns\" que arrasan todo lo que encuentran a su paso. Sólo Scooby-Doo y su grupo de amigos podrán resolver este misterioso caso y salvar Caleta Crystal.",
-    "imagen": "https://image.tmdb.org/t/p/w780/vDKCG4Qt8Tm0ot5zOVSVwZRR3Yc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5gTQmnGYKxDfmUWJ9GUWqrszRxN.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1Ia9T1lvtjDaLLLEmHOQZxnunWO7cB9zv/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "¡Scooby-Doo! Conoce a Agallas, el perro cobarde",
+    "descripcion": "Scooby-Doo y sus amigos encuentran un objeto extraño en medio de Nowhere, Kansas, la ciudad natal de Agallas y sus dueños, Eustaquio y Muriel.",
+    "imagen": "https://image.tmdb.org/t/p/w780/g9cyiDTw5SQhbI7SRDjBUMr14kV.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1mQ-0LNi4iXIneRpGB3OPjlEPi87sJo8H/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 721656,
+    "tmdbType": "movie",
+    "tituloOriginal": "Happy Halloween, Scooby-Doo!",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5gTQmnGYKxDfmUWJ9GUWqrszRxN.jpg",
     "year": "2020",
     "fechaEstreno": "2020-10-06",
     "rating": "7.7",
     "votos": 263,
     "runtime": "1h 20min",
+    "runtimeMin": 80,
     "genres": [
       "Familia",
       "Animación",
@@ -1391,31 +1362,29 @@
         "rating": "7.5"
       }
     ],
-    "tmdbId": 721656,
-    "tmdbType": "movie",
-    "runtimeMin": 80,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-721656"
-  },
-  {
-    "titulo": "Pitufos",
-    "tituloOriginal": "Smurfs",
-    "descripcion": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
-    "imagen": "https://image.tmdb.org/t/p/w780/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1kNj7qMkyzi--CnU3J7_q2MK4H66IVhIY/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "¡Feliz Halloween, Scooby Doo!",
+    "descripcion": "Con toda clase de monstruos falsos y montones de caramelos por doquier, Halloween es un paraíso para los amantes de la comida. Este año, sin embargo, su fiesta por excelencia se transforma en una pesadilla a causa de un huerto de calabazas que ha sido infectado por un extraño flujo tóxico, generando un ejército imparable de \"jack-o-lanterns\" que arrasan todo lo que encuentran a su paso. Sólo Scooby-Doo y su grupo de amigos podrán resolver este misterioso caso y salvar Caleta Crystal.",
+    "imagen": "https://image.tmdb.org/t/p/w780/vDKCG4Qt8Tm0ot5zOVSVwZRR3Yc.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1Ia9T1lvtjDaLLLEmHOQZxnunWO7cB9zv/view?usp=sharing"
+  },
+  {
+    "tmdbId": 936108,
+    "tmdbType": "movie",
+    "tituloOriginal": "Smurfs",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
     "year": "2025",
     "fechaEstreno": "2025-06-30",
     "rating": "5.7",
     "votos": 292,
     "runtime": "1h 29min",
+    "runtimeMin": 89,
     "genres": [
       "Animación",
       "Familia",
@@ -1534,31 +1503,29 @@
         "rating": "6.5"
       }
     ],
-    "tmdbId": 936108,
-    "tmdbType": "movie",
-    "runtimeMin": 89,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-936108"
-  },
-  {
-    "titulo": "Ice Age: La edad de hielo",
-    "tituloOriginal": "Ice Age",
-    "descripcion": "Hace muchos, muchos años, tantos como 20.000, una pequeña ardirata de nombre Scrat quería esconder una bellota en el hielo. Pero lo que hace es provocar una semicatástrofe que provoca que todos los animales migren hacia el sur, hacia tierras más cálidas. Bueno, lo que se dice todos, todos, no. Porque hay uno que lleva la contraria: se trata del mamut Manfred, un auténtico lobo solitario vagabundo y soberbio que va hacia el norte sólo porque los demás están yendo hacia el sur.",
-    "imagen": "https://image.tmdb.org/t/p/w780/yzz9kZPeNtJLd3LxgbO6fBxNxez.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8pwIhymsxfAVjrAE7syDjQULn37.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1cqP5ZAOIuoRqZaMAp9SfeLyKinHaVlEy/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Pitufos",
+    "descripcion": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
+    "imagen": "https://image.tmdb.org/t/p/w780/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1kNj7qMkyzi--CnU3J7_q2MK4H66IVhIY/view?usp=sharing"
+  },
+  {
+    "tmdbId": 425,
+    "tmdbType": "movie",
+    "tituloOriginal": "Ice Age",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8pwIhymsxfAVjrAE7syDjQULn37.jpg",
     "year": "2002",
     "fechaEstreno": "2002-03-14",
     "rating": "7.4",
     "votos": 14732,
     "runtime": "1h 15min",
+    "runtimeMin": 75,
     "genres": [
       "Animación",
       "Comedia",
@@ -1678,31 +1645,28 @@
         "rating": "6.8"
       }
     ],
-    "tmdbId": 425,
-    "tmdbType": "movie",
-    "runtimeMin": 75,
     "homepage": "http://www.fox.es/ice-age-la-edad-de-hielo",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-425"
-  },
-  {
-    "titulo": "Guardianes del Espacio",
-    "tituloOriginal": "Thunderbirds Are GO",
-    "descripcion": "Zero-X es una nave construida para transportar navegantes vivos a Marte. Un viaje que estará lleno de aventuras y problemas. No sólo descubrirán algo muy extraño que habita en el lejano planeta, sino que, además, serán víctimas de un sabotaje. Afortunadamente para ellos el equipo de “Rescate Internacional” seguirá atentamente la misión",
-    "imagen": "https://image.tmdb.org/t/p/w780/zxas35jcj2wOdW5TVOVoMDdGJrM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2ULcmRBUxzunUlQ1gFDrjnoCEPy.jpg",
-    "urlDrive": "https://ok.ru/video/1509437475544",
-    "urlOkRu": "",
+    "titulo": "Ice Age: La edad de hielo",
+    "descripcion": "Hace muchos, muchos años, tantos como 20.000, una pequeña ardirata de nombre Scrat quería esconder una bellota en el hielo. Pero lo que hace es provocar una semicatástrofe que provoca que todos los animales migren hacia el sur, hacia tierras más cálidas. Bueno, lo que se dice todos, todos, no. Porque hay uno que lleva la contraria: se trata del mamut Manfred, un auténtico lobo solitario vagabundo y soberbio que va hacia el norte sólo porque los demás están yendo hacia el sur.",
+    "imagen": "https://image.tmdb.org/t/p/w780/yzz9kZPeNtJLd3LxgbO6fBxNxez.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1cqP5ZAOIuoRqZaMAp9SfeLyKinHaVlEy/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 35780,
+    "tituloOriginal": "Thunderbirds Are GO",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2ULcmRBUxzunUlQ1gFDrjnoCEPy.jpg",
     "year": "1966",
     "fechaEstreno": "1966-12-15",
     "rating": "6.4",
     "votos": 60,
     "runtime": "1h 33min",
+    "runtimeMin": 93,
     "genres": [
       "Animación",
       "Familia",
@@ -1822,25 +1786,25 @@
         "rating": "6.8"
       }
     ],
-    "tmdbId": 35780,
-    "runtimeMin": 93,
     "homepage": "",
-    "id": "anim-movie-35780"
-  },
-  {
-    "titulo": "Gungo y Los Juegos Cavernícolas",
-    "tituloOriginal": "Gungo y Los Juegos Cavernícolas",
-    "imagen": "https://image.tmdb.org/t/p/w780/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1lzsL_OgmSkGVkYmuAXrX1RH5jXAEsy5M/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Guardianes del Espacio",
+    "descripcion": "Zero-X es una nave construida para transportar navegantes vivos a Marte. Un viaje que estará lleno de aventuras y problemas. No sólo descubrirán algo muy extraño que habita en el lejano planeta, sino que, además, serán víctimas de un sabotaje. Afortunadamente para ellos el equipo de “Rescate Internacional” seguirá atentamente la misión",
+    "imagen": "https://image.tmdb.org/t/p/w780/zxas35jcj2wOdW5TVOVoMDdGJrM.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://ok.ru/video/1509437475544"
+  },
+  {
+    "tmdbId": 1548369,
+    "tmdbType": "movie",
+    "tituloOriginal": "Gungo y Los Juegos Cavernícolas",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
     "year": "2026",
     "fechaEstreno": "2026-09-03",
     "rating": "9.0",
     "votos": 22,
     "runtime": "1h 28min",
+    "runtimeMin": 88,
     "genres": [
       "Animación",
       "Comedia",
@@ -1959,32 +1923,29 @@
         "rating": "8.3"
       }
     ],
-    "tmdbId": 1548369,
-    "tmdbType": "movie",
-    "runtimeMin": 88,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": false,
-    "id": "anim-movie-1548369"
-  },
-  {
-    "titulo": "Hermanastras",
-    "tituloOriginal": "Steps",
-    "descripcion": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
-    "imagen": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1UmiOf2nZ_NAMw17RZ95jLxwSraxObBPz/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Gungo y Los Juegos Cavernícolas",
+    "descripcion": "",
+    "imagen": "https://image.tmdb.org/t/p/w780/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1lzsL_OgmSkGVkYmuAXrX1RH5jXAEsy5M/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1595124,
+    "tmdbType": "movie",
+    "tituloOriginal": "Steps",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
     "year": "2026",
     "fechaEstreno": "2026-11-20",
     "rating": "6.6",
     "votos": 42,
     "runtime": "1h 47min",
+    "runtimeMin": 107,
     "genres": [
       "Animación",
       "Familia",
@@ -2105,32 +2066,29 @@
         "rating": "6.4"
       }
     ],
-    "tmdbId": 1595124,
-    "tmdbType": "movie",
-    "runtimeMin": 107,
     "homepage": "https://www.netflix.com/es/title/81212809",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": false,
-    "id": "anim-movie-1595124"
-  },
-  {
-    "titulo": "La familia Proud: Especial de navidad",
-    "tituloOriginal": "A Proud Family Wizmas",
-    "descripcion": "Tras arruinar accidentalmente la Navidad, Penny Proud debe hacer lo necesario para salvarla en Emilyville y el resto del mundo.",
-    "imagen": "https://image.tmdb.org/t/p/w780/8JY6G5DSp8NUweUz5xJ5NtyqSp3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/k7YOmsgZfwexs7ayH3HHneVLaZd.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1ndVWwFxvPK_Nyik330_EasxFAR_jphL0/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Hermanastras",
+    "descripcion": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
+    "imagen": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1UmiOf2nZ_NAMw17RZ95jLxwSraxObBPz/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1716604,
+    "tmdbType": "movie",
+    "tituloOriginal": "A Proud Family Wizmas",
+    "backdrop": "https://image.tmdb.org/t/p/original/k7YOmsgZfwexs7ayH3HHneVLaZd.jpg",
     "year": "2026",
     "fechaEstreno": "2026-11-14",
     "rating": "5.2",
     "votos": 9,
     "runtime": "51min",
+    "runtimeMin": 51,
     "genres": [
       "Animación",
       "Comedia",
@@ -2250,32 +2208,29 @@
         "rating": "7.2"
       }
     ],
-    "tmdbId": 1716604,
-    "tmdbType": "movie",
-    "runtimeMin": 51,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": true,
-    "id": "anim-movie-1716604"
-  },
-  {
-    "titulo": "El pez pucheros",
-    "tituloOriginal": "The Pout-Pout Fish",
-    "descripcion": "Cuando se produce una catástrofe, el huraño y susceptible Pez Pucheros y su hiperactivo compañero, el dragón marino Pip, deben embarcarse en una aventura en busca de un pez mítico que les conceda el deseo de salvar sus hogares.",
-    "imagen": "https://image.tmdb.org/t/p/w780/y1pNpAeVi4hmAV2R1qT10rt9UdJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1MwOiyBhRCFt-IPWA0eEudAIOzL9tfDcF/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "La familia Proud: Especial de navidad",
+    "descripcion": "Tras arruinar accidentalmente la Navidad, Penny Proud debe hacer lo necesario para salvarla en Emilyville y el resto del mundo.",
+    "imagen": "https://image.tmdb.org/t/p/w780/8JY6G5DSp8NUweUz5xJ5NtyqSp3.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1ndVWwFxvPK_Nyik330_EasxFAR_jphL0/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1146058,
+    "tmdbType": "movie",
+    "tituloOriginal": "The Pout-Pout Fish",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
     "year": "2026",
     "fechaEstreno": "2026-01-01",
     "rating": "5.4",
     "votos": 19,
     "runtime": "1h 31min",
+    "runtimeMin": 91,
     "genres": [
       "Animación",
       "Familia",
@@ -2395,32 +2350,29 @@
         "rating": "6.3"
       }
     ],
-    "tmdbId": 1146058,
-    "tmdbType": "movie",
-    "runtimeMin": 91,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": false,
-    "id": "anim-movie-1146058"
-  },
-  {
-    "titulo": "Hot Wheels ¡A correr!: El ataque del T-Rex",
-    "tituloOriginal": "Hot Wheels Let's Race: Attack of the T-Rex",
-    "descripcion": "Cuando un gigantesco tiranosaurio amenaza la ciudad de Hot Wheels, Coop y sus amigos deben correr contrarreloj para rescatar a sus habitantes y salvar el día.",
-    "imagen": "https://image.tmdb.org/t/p/w780/7U9AeL58qz0Rx3w4ywCRCuiId5D.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1kcgdYMe1u_nymcYjTnJnEr5oVVk9MwMW/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "El pez pucheros",
+    "descripcion": "Cuando se produce una catástrofe, el huraño y susceptible Pez Pucheros y su hiperactivo compañero, el dragón marino Pip, deben embarcarse en una aventura en busca de un pez mítico que les conceda el deseo de salvar sus hogares.",
+    "imagen": "https://image.tmdb.org/t/p/w780/y1pNpAeVi4hmAV2R1qT10rt9UdJ.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1MwOiyBhRCFt-IPWA0eEudAIOzL9tfDcF/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1802674,
+    "tmdbType": "movie",
+    "tituloOriginal": "Hot Wheels Let's Race: Attack of the T-Rex",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg",
     "year": "2026",
     "fechaEstreno": "2026-10-20",
     "rating": "8.0",
     "votos": 9,
     "runtime": "47min",
+    "runtimeMin": 47,
     "genres": [
       "Animación",
       "Familia",
@@ -2509,31 +2461,29 @@
         "rating": "6.7"
       }
     ],
-    "tmdbId": 1802674,
-    "tmdbType": "movie",
-    "runtimeMin": 47,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-1802674"
-  },
-  {
-    "titulo": "La Oveja Shaun: Misión Calabaza",
-    "tituloOriginal": "Shaun the Sheep: The Beast of Mossy Bottom",
-    "descripcion": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
-    "imagen": "https://image.tmdb.org/t/p/w780/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1zYJgZdlar_dwA0QBzXEhnAbXFDJHoqqo/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Hot Wheels ¡A correr!: El ataque del T-Rex",
+    "descripcion": "Cuando un gigantesco tiranosaurio amenaza la ciudad de Hot Wheels, Coop y sus amigos deben correr contrarreloj para rescatar a sus habitantes y salvar el día.",
+    "imagen": "https://image.tmdb.org/t/p/w780/7U9AeL58qz0Rx3w4ywCRCuiId5D.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1kcgdYMe1u_nymcYjTnJnEr5oVVk9MwMW/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1477104,
+    "tmdbType": "movie",
+    "tituloOriginal": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
     "year": "2026",
     "fechaEstreno": "2026-09-17",
     "rating": "7.4",
     "votos": 33,
     "runtime": "1h 21min",
+    "runtimeMin": 81,
     "genres": [
       "Animación",
       "Ciencia ficción",
@@ -2652,31 +2602,29 @@
         "rating": "6.0"
       }
     ],
-    "tmdbId": 1477104,
-    "tmdbType": "movie",
-    "runtimeMin": 81,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-1477104"
-  },
-  {
-    "titulo": "Zootrópolis 2",
-    "tituloOriginal": "Zootopia 2",
-    "descripcion": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
-    "imagen": "https://image.tmdb.org/t/p/w780/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1U2kDtGT6WoRCs0x1EGk-4SKG1KpXhfnL/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "La Oveja Shaun: Misión Calabaza",
+    "descripcion": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+    "imagen": "https://image.tmdb.org/t/p/w780/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1zYJgZdlar_dwA0QBzXEhnAbXFDJHoqqo/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1084242,
+    "tmdbType": "movie",
+    "tituloOriginal": "Zootopia 2",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
     "year": "2025",
     "fechaEstreno": "2025-11-26",
     "rating": "7.7",
     "votos": 3601,
     "runtime": "1h 47min",
+    "runtimeMin": 107,
     "genres": [
       "Animación",
       "Aventura",
@@ -2797,31 +2745,29 @@
         "rating": "7.0"
       }
     ],
-    "tmdbId": 1084242,
-    "tmdbType": "movie",
-    "runtimeMin": 107,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-1084242"
-  },
-  {
-    "titulo": "Gatos en el museo 2: Tesoros de Egipto",
-    "tituloOriginal": "Коты Эрмитажа 2. Тайна египетского зала",
-    "descripcion": "Hace dos años, nuestros personajes, el ratón Maurice, y los gatos Vincent y Cleopatra, salvaron la Mona Lisa. Ahora están ansiosos por vivir nuevas aventuras. Maurice encuentra un antiguo papiro que revela la ubicación de un Genio egipcio, quien solo concede un deseo cada mil años. Todos los personajes quieren algo diferente, por lo que compiten para llegar al Genio primero. Durante su viaje por Egipto, visitan las Pirámides, navegan por el Nilo y exploran los túneles secretos de Luxor. A pesar de enfrentarse a peligros, descubren que no necesitan al Genio para cumplir sus deseos, ya que la verdadera riqueza está en la amistad y el trabajo en equipo. Por otro lado, Keisuke Fujiki, un neurocirujano, es acusado injustamente de empujar a su novia desde la azotea del hospital. Ahora es un fugitivo que busca descubrir la verdad detrás de la muerte de su novia.",
-    "imagen": "https://image.tmdb.org/t/p/w780/cmox8x2F12Fc6v50SpzBc5KWuZS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1AvfYWFvZ0SJk1rQLLVAyMvu8tcw5MLtV/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Zootrópolis 2",
+    "descripcion": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
+    "imagen": "https://image.tmdb.org/t/p/w780/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1U2kDtGT6WoRCs0x1EGk-4SKG1KpXhfnL/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1264821,
+    "tmdbType": "movie",
+    "tituloOriginal": "Коты Эрмитажа 2. Тайна египетского зала",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg",
     "year": "2026",
     "fechaEstreno": "2026-03-26",
     "rating": "6.2",
     "votos": 4,
     "runtime": "1h 30min",
+    "runtimeMin": 90,
     "genres": [
       "Animación"
     ],
@@ -2898,31 +2844,28 @@
         "rating": "6.3"
       }
     ],
-    "tmdbId": 1264821,
-    "tmdbType": "movie",
-    "runtimeMin": 90,
     "homepage": "",
     "creadores": [],
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "id": "anim-movie-1264821"
+    "titulo": "Gatos en el museo 2: Tesoros de Egipto",
+    "descripcion": "Hace dos años, nuestros personajes, el ratón Maurice, y los gatos Vincent y Cleopatra, salvaron la Mona Lisa. Ahora están ansiosos por vivir nuevas aventuras. Maurice encuentra un antiguo papiro que revela la ubicación de un Genio egipcio, quien solo concede un deseo cada mil años. Todos los personajes quieren algo diferente, por lo que compiten para llegar al Genio primero. Durante su viaje por Egipto, visitan las Pirámides, navegan por el Nilo y exploran los túneles secretos de Luxor. A pesar de enfrentarse a peligros, descubren que no necesitan al Genio para cumplir sus deseos, ya que la verdadera riqueza está en la amistad y el trabajo en equipo. Por otro lado, Keisuke Fujiki, un neurocirujano, es acusado injustamente de empujar a su novia desde la azotea del hospital. Ahora es un fugitivo que busca descubrir la verdad detrás de la muerte de su novia.",
+    "imagen": "https://image.tmdb.org/t/p/w780/cmox8x2F12Fc6v50SpzBc5KWuZS.jpg",
+    "codigo": null,
+    "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1AvfYWFvZ0SJk1rQLLVAyMvu8tcw5MLtV/view?usp=sharing"
   },
   {
-    "titulo": "La isla olvidada",
+    "tmdbId": 1465063,
     "tituloOriginal": "Forgotten Island",
-    "descripcion": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
-    "imagen": "https://image.tmdb.org/t/p/original/2Y4rWX8eBXWqpa1Ty2n4t9oACHz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/e2R2O5QLIdAEcAZih8tNjkDBtcH.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1VURN0-VUfrUnIguRzonjSPU9sPNuHDfy/view?usp=sharing",
-    "urlOkRu": "",
-    "codigo": null,
-    "qualityTag": "Latino",
     "year": "2026",
     "fechaEstreno": "2026-09-10",
     "rating": "8.2",
     "votos": 52,
     "runtime": "1h 49min",
+    "runtimeMin": 109,
     "genres": [
       "Animación",
       "Aventura",
@@ -3043,26 +2986,24 @@
         "rating": "7.9"
       }
     ],
-    "tmdbId": 1465063,
-    "runtimeMin": 109,
     "homepage": "",
-    "id": "anim-movie-1465063"
+    "titulo": "La isla olvidada",
+    "descripcion": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
+    "imagen": "https://image.tmdb.org/t/p/original/2Y4rWX8eBXWqpa1Ty2n4t9oACHz.jpg",
+    "codigo": null,
+    "qualityTag": "Latino",
+    "urlDrive": "https://drive.google.com/file/d/1VURN0-VUfrUnIguRzonjSPU9sPNuHDfy/view?usp=sharing"
   },
   {
-    "titulo": "Padre de familia: Happy Hell-o-ween",
+    "tmdbId": 1788735,
     "tituloOriginal": "Family Guy Happy Hell-o-ween",
-    "descripcion": "Brian y Stewie acaban en el infierno tras 24 temporadas de mal comportamiento y terminan al mando cuando consiguen sacar de quicio incluso al mismísimo diablo.",
-    "imagen": "https://image.tmdb.org/t/p/original/aHIq3DbkglpVgVrS5rvrLtxbLTd.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/iMx8vNPaiekbxMmn9DT7ozKOmnR.jpg",
-    "urlDrive": "https://drive.google.com/file/d/19wva19k4fTgVzW49CwIN9RQXCfr7uiHn/view?usp=drive_link",
-    "urlOkRu": "",
-    "codigo": null,
-    "qualityTag": "",
     "year": "2026",
     "fechaEstreno": "2026-10-05",
     "rating": "6.4",
     "votos": 9,
     "runtime": "22min",
+    "runtimeMin": 22,
     "genres": [
       "Animación",
       "Terror"
@@ -3155,158 +3096,18 @@
         "rating": "7.3"
       }
     ],
-    "tmdbId": 1788735,
-    "runtimeMin": 22,
     "homepage": "",
-    "id": "anim-movie-1788735"
-  },
-  {
-    "titulo": "Quantum Supremacy",
-    "tituloOriginal": "Quantum Supremacy",
-    "descripcion": "En un futuro amenazado por robots deshonestos y una IA todopoderosa, el Capitán Monroe y su tripulación corren para evitar la caída de la humanidad.",
-    "imagen": "https://image.tmdb.org/t/p/w780/gytLKZR6X3w8iwpgPuzILY77Wda.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/zEsFCfW7c8x2X7q3uLbZYoGka7O.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1wG76wj_sFjRPDXItxfW18fuVOcXVOW2d/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Padre de familia: Happy Hell-o-ween",
+    "descripcion": "Brian y Stewie acaban en el infierno tras 24 temporadas de mal comportamiento y terminan al mando cuando consiguen sacar de quicio incluso al mismísimo diablo.",
+    "imagen": "https://image.tmdb.org/t/p/original/aHIq3DbkglpVgVrS5rvrLtxbLTd.jpg",
     "codigo": null,
     "qualityTag": "",
-    "year": "2026",
-    "fechaEstreno": "2026-02-16",
-    "rating": "4.3",
-    "votos": 55,
-    "runtime": "1h 17min",
-    "genres": [
-      "Ciencia ficción",
-      "Animación",
-      "Aventura",
-      "Acción"
-    ],
-    "generosTexto": "Ciencia ficción, Animación, Aventura, Acción",
-    "clasificacion": "PG-13",
-    "tagline": "",
-    "director": "Jesse Baget",
-    "guionistas": "Steven Barton",
-    "reparto": [
-      {
-        "nombre": "Cuba Gooding Jr.",
-        "personaje": "Captain Marcus Monroe",
-        "foto": "https://image.tmdb.org/t/p/w185/2JguzbpOXoTGzSmLbWFlulKyyAe.jpg"
-      },
-      {
-        "nombre": "Mike Ayiotis",
-        "personaje": "Bronze",
-        "foto": ""
-      },
-      {
-        "nombre": "Storm Watters",
-        "personaje": "KK/Rominoff",
-        "foto": ""
-      },
-      {
-        "nombre": "Andrew Helbig",
-        "personaje": "Admiral Genus",
-        "foto": ""
-      },
-      {
-        "nombre": "Richie Ammons",
-        "personaje": "Aggros",
-        "foto": ""
-      },
-      {
-        "nombre": "Art Brown",
-        "personaje": "Detour",
-        "foto": ""
-      },
-      {
-        "nombre": "Tyler Gotch",
-        "personaje": "Farenheit",
-        "foto": ""
-      },
-      {
-        "nombre": "Michael Hajintonis",
-        "personaje": "Human Hostage",
-        "foto": ""
-      },
-      {
-        "nombre": "Steven Rathbone",
-        "personaje": "Ice",
-        "foto": ""
-      },
-      {
-        "nombre": "Mike Ayiotis",
-        "personaje": "Jumper",
-        "foto": ""
-      },
-      {
-        "nombre": "Simon Jackson",
-        "personaje": "Quantum",
-        "foto": ""
-      },
-      {
-        "nombre": "Addison Ford",
-        "personaje": "Stickler",
-        "foto": ""
-      }
-    ],
-    "pais": "United States of America",
-    "idioma": "en",
-    "productoras": "Ruthless Studios",
-    "presupuesto": 0,
-    "recaudacion": 0,
-    "trailerUrl": "",
-    "coleccion": "",
-    "keywords": "",
-    "similares": [
-      {
-        "titulo": "Babylon 5: El viaje a casa",
-        "poster": "https://image.tmdb.org/t/p/w342/wRU8I8q7N23bFA6vtxktgPrjZxu.jpg",
-        "year": "2023",
-        "rating": "7.1"
-      },
-      {
-        "titulo": "Escuadrón Suicida: Consecuencias infernales",
-        "poster": "https://image.tmdb.org/t/p/w342/gcEYpZR6fiivjya7SkQ6fzhv2VX.jpg",
-        "year": "2018",
-        "rating": "7.1"
-      },
-      {
-        "titulo": "Babylon 5: La Leyenda de los Rangers",
-        "poster": "https://image.tmdb.org/t/p/w342/bIhOn8xKsOQGjiNCQ8sKoQyYmNa.jpg",
-        "year": "2002",
-        "rating": "6.0"
-      },
-      {
-        "titulo": "Código 8 (Parte 2)",
-        "poster": "https://image.tmdb.org/t/p/w342/ao4eKQf4K8qOQWACLSqkwt4y6CT.jpg",
-        "year": "2024",
-        "rating": "6.4"
-      },
-      {
-        "titulo": "Batman: El Regreso del Caballero Oscuro (Edición Deluxe)",
-        "poster": "https://image.tmdb.org/t/p/w342/9atLJg6vLlsVIYIGihDv8Vp9QVG.jpg",
-        "year": "2013",
-        "rating": "8.1"
-      },
-      {
-        "titulo": "Los hermanos Venture: Radiante es la sangre del corazón del babuino",
-        "poster": "https://image.tmdb.org/t/p/w342/ooPJM965UewJFJFSqndO37RS0z0.jpg",
-        "year": "2023",
-        "rating": "7.3"
-      }
-    ],
-    "tmdbId": 1297311,
-    "id": "anim-movie-1297311"
+    "urlDrive": "https://drive.google.com/file/d/19wva19k4fTgVzW49CwIN9RQXCfr7uiHn/view?usp=drive_link"
   },
   {
-    "titulo": "Los Simpson: Yellow Mirror: la realidad paralela de Homero",
+    "tmdbId": 1729723,
     "tituloOriginal": "Yellow Mirror",
-    "descripcion": "Una lámpara defectuosa revela una verdad desgarradora sobre lo que Homer cree que es la realidad, y una tableta con inteligencia artificial se hace amiga de Maggie y la controla. Los Simpson luchan por encontrar la luz a través de dos historias oscuras, curiosas y extrañas.",
-    "imagen": "https://image.tmdb.org/t/p/w780/wybH2AK9kazNW7WYKST1YzUKP75.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1fYkBxILnHOIgirgx5Iy_rZH8rJDZh68g/view?usp=drive_link",
-    "urlOkRu": "",
-    "codigo": null,
-    "qualityTag": "",
     "year": "2026",
     "fechaEstreno": "2026-08-26",
     "rating": "8.1",
@@ -3430,19 +3231,17 @@
         "rating": "6.1"
       }
     ],
-    "tmdbId": 1729723,
-    "id": "anim-movie-1729723"
-  },
-  {
-    "titulo": "La Patrulla Canina: La dino película",
-    "tituloOriginal": "PAW Patrol: The Dino Movie",
-    "descripcion": "Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.",
-    "imagen": "https://image.tmdb.org/t/p/w780/5aYdIHHt8WbtYzuhCSFfJC6NYHK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/c9Vatzm113Q3HgYsqThfYf0mpsr.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1fYkBxILnHOIgirgx5Iy_rZH8rJDZh68g/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Los Simpson: Yellow Mirror: la realidad paralela de Homero",
+    "descripcion": "Una lámpara defectuosa revela una verdad desgarradora sobre lo que Homer cree que es la realidad, y una tableta con inteligencia artificial se hace amiga de Maggie y la controla. Los Simpson luchan por encontrar la luz a través de dos historias oscuras, curiosas y extrañas.",
+    "imagen": "https://image.tmdb.org/t/p/w780/wybH2AK9kazNW7WYKST1YzUKP75.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1fYkBxILnHOIgirgx5Iy_rZH8rJDZh68g/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1185806,
+    "tituloOriginal": "PAW Patrol: The Dino Movie",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/c9Vatzm113Q3HgYsqThfYf0mpsr.jpg",
     "year": "2026",
     "fechaEstreno": "2026-07-23",
     "rating": "8.2",
@@ -3568,19 +3367,17 @@
         "rating": "6.2"
       }
     ],
-    "tmdbId": 1185806,
-    "id": "anim-movie-1185806"
-  },
-  {
-    "titulo": "Toy Story 5",
-    "tituloOriginal": "Toy Story 5",
-    "descripcion": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
-    "imagen": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1prGXhjyalLAxx7Aax-DczKVMsz3F7TIH/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "La Patrulla Canina: La dino película",
+    "descripcion": "Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.",
+    "imagen": "https://image.tmdb.org/t/p/w780/5aYdIHHt8WbtYzuhCSFfJC6NYHK.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1fYkBxILnHOIgirgx5Iy_rZH8rJDZh68g/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1084244,
+    "tituloOriginal": "Toy Story 5",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
     "year": "2026",
     "fechaEstreno": "2026-06-17",
     "rating": "8.3",
@@ -3705,19 +3502,17 @@
         "rating": "6.9"
       }
     ],
-    "tmdbId": 1084244,
-    "id": "anim-movie-1084244"
-  },
-  {
-    "titulo": "Elio",
-    "tituloOriginal": "Elio",
-    "descripcion": "Cuenta la historia de Elio, un niño de 11 años, que lucha por encajar hasta que de repente es transportado por extraterrestres y es elegido para ser el embajador galáctico de la Tierra.",
-    "imagen": "https://image.tmdb.org/t/p/w780/fqF7z5A8kFIrNtSdpEfjE539fna.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1N5hVJ04kO38t1ayMjPl3cLWDroJRYh4O/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Toy Story 5",
+    "descripcion": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "imagen": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1prGXhjyalLAxx7Aax-DczKVMsz3F7TIH/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1022787,
+    "tituloOriginal": "Elio",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
     "year": "2025",
     "fechaEstreno": "2025-06-18",
     "rating": "6.9",
@@ -3843,19 +3638,17 @@
         "rating": "6.9"
       }
     ],
-    "tmdbId": 1022787,
-    "id": "anim-movie-1022787"
-  },
-  {
-    "titulo": "LEGO Disney Princess: Caos Mágico",
-    "tituloOriginal": "LEGO Disney Princess: Magical Mayhem",
-    "descripcion": "Durante una fuerte tormenta, los personajes de la princesa y sus amigos compinches acogen a los animales necesitados mientras disfrutan de un agradable día en su castillo. Pero cuando los animales se vuelven locos, estalla el caos. Sleuthing descubre a un villano travieso que está detrás de todo esto y, gracias al trabajo en equipo, la rapidez de pensamiento y la ayuda de un amigo inesperado, los personajes de la princesa deberán restablecer el orden y salvar su hogar.",
-    "imagen": "https://image.tmdb.org/t/p/w780/21SCsrJ2dd6tnYHMjOFZLt2E4Nl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kBrBcgdite6vpa6VkYEcjZuof7z.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1NqIGl929Qp0QFsvotX9s5KVrdlnGsGjs/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Elio",
+    "descripcion": "Cuenta la historia de Elio, un niño de 11 años, que lucha por encajar hasta que de repente es transportado por extraterrestres y es elegido para ser el embajador galáctico de la Tierra.",
+    "imagen": "https://image.tmdb.org/t/p/w780/fqF7z5A8kFIrNtSdpEfjE539fna.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1N5hVJ04kO38t1ayMjPl3cLWDroJRYh4O/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1732625,
+    "tituloOriginal": "LEGO Disney Princess: Magical Mayhem",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kBrBcgdite6vpa6VkYEcjZuof7z.jpg",
     "year": "2026",
     "fechaEstreno": "2026-08-21",
     "rating": "6.7",
@@ -3981,24 +3774,23 @@
         "rating": "6.7"
       }
     ],
-    "tmdbId": 1732625,
-    "id": "anim-movie-1732625"
-  },
-  {
-    "titulo": "Hoppers",
-    "tituloOriginal": "Hoppers",
-    "descripcion": "Una amante de los animales aprovecha la oportunidad de utilizar una tecnología que coloca su conciencia en un castor robótico, descubriendo misterios dentro del mundo animal que van más allá de lo que podría haber imaginado.",
-    "imagen": "https://image.tmdb.org/t/p/original/b0fqDsVVzyLUEP9xOIv9Ja1OjIc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/19s4DNIDKbK1zXFxov5J4ECFogl.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1w0-3P36bgkdBCPx-61XK3gQrrZ55sv7t/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "LEGO Disney Princess: Caos Mágico",
+    "descripcion": "Durante una fuerte tormenta, los personajes de la princesa y sus amigos compinches acogen a los animales necesitados mientras disfrutan de un agradable día en su castillo. Pero cuando los animales se vuelven locos, estalla el caos. Sleuthing descubre a un villano travieso que está detrás de todo esto y, gracias al trabajo en equipo, la rapidez de pensamiento y la ayuda de un amigo inesperado, los personajes de la princesa deberán restablecer el orden y salvar su hogar.",
+    "imagen": "https://image.tmdb.org/t/p/w780/21SCsrJ2dd6tnYHMjOFZLt2E4Nl.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1NqIGl929Qp0QFsvotX9s5KVrdlnGsGjs/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1327819,
+    "tituloOriginal": "Hoppers",
+    "backdrop": "https://image.tmdb.org/t/p/original/19s4DNIDKbK1zXFxov5J4ECFogl.jpg",
     "year": "2026",
     "fechaEstreno": "2026-03-04",
     "rating": "8.1",
     "votos": 2393,
     "runtime": "1h 44min",
+    "runtimeMin": 0,
     "genres": [
       "Aventura",
       "Animación",
@@ -4119,21 +3911,18 @@
         "rating": "5.9"
       }
     ],
-    "tmdbId": 1327819,
-    "runtimeMin": 0,
     "homepage": "",
-    "id": "anim-movie-1327819"
-  },
-  {
-    "titulo": "Grand Theft Auto VI: Una mirada extendida",
-    "tituloOriginal": "Grand Theft Auto VI: An Extended Look",
-    "descripcion": "No te pierdas la próxima evolución de la revolucionaria saga Grand Theft Auto.",
-    "imagen": "https://image.tmdb.org/t/p/w780/923Rlahei29QkKDFSKXoGAu6Uj7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/po0uFYwWNByHQzHLCVJ6FetkN4M.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1UQ533Xt8dygJumtFGgD8HStZ7zJ3PNjR/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Hoppers",
+    "descripcion": "Una amante de los animales aprovecha la oportunidad de utilizar una tecnología que coloca su conciencia en un castor robótico, descubriendo misterios dentro del mundo animal que van más allá de lo que podría haber imaginado.",
+    "imagen": "https://image.tmdb.org/t/p/original/b0fqDsVVzyLUEP9xOIv9Ja1OjIc.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1w0-3P36bgkdBCPx-61XK3gQrrZ55sv7t/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1744462,
+    "tituloOriginal": "Grand Theft Auto VI: An Extended Look",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/po0uFYwWNByHQzHLCVJ6FetkN4M.jpg",
     "year": "2026",
     "fechaEstreno": "2026-08-27",
     "rating": "8.8",
@@ -4213,19 +4002,17 @@
         "rating": "5.9"
       }
     ],
-    "tmdbId": 1744462,
-    "id": "anim-movie-1744462"
-  },
-  {
-    "titulo": "Vaiana 2",
-    "tituloOriginal": "Moana 2",
-    "descripcion": "Tras recibir una inesperada llamada de sus antepasados, Vaiana debe viajar a los lejanos mares de Oceanía y adentrarse en peligrosas aguas perdidas para vivir una aventura sin precedentes.",
-    "imagen": "https://image.tmdb.org/t/p/w780/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1_g7LycX-AOSRax6xloKdpRTgvq7bYeQF/view?usp=sharing",
-    "urlOkRu": "",
+    "titulo": "Grand Theft Auto VI: Una mirada extendida",
+    "descripcion": "No te pierdas la próxima evolución de la revolucionaria saga Grand Theft Auto.",
+    "imagen": "https://image.tmdb.org/t/p/w780/923Rlahei29QkKDFSKXoGAu6Uj7.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1UQ533Xt8dygJumtFGgD8HStZ7zJ3PNjR/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 1241982,
+    "tituloOriginal": "Moana 2",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
     "year": "2024",
     "fechaEstreno": "2024-11-21",
     "rating": "7.0",
@@ -4351,19 +4138,17 @@
         "rating": "7.0"
       }
     ],
-    "tmdbId": 1241982,
-    "id": "anim-movie-1241982"
-  },
-  {
-    "titulo": "LEGO Star Wars: The Mandalorian",
-    "tituloOriginal": "LEGO Star Wars: The Mandalorian",
-    "descripcion": "El Mandaloriano y Grogu se unen a sus aliados para celebrar una fiesta épica en homenaje a su heroísmo. Mientras los amigos entretienen al público con relatos de sus aventuras, se cierne sobre ellos la amenaza de unos piratas.",
-    "imagen": "https://image.tmdb.org/t/p/w780/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1YJTsJj3LpuUOCxdZH8RlRhCLQBlphJYo/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "Vaiana 2",
+    "descripcion": "Tras recibir una inesperada llamada de sus antepasados, Vaiana debe viajar a los lejanos mares de Oceanía y adentrarse en peligrosas aguas perdidas para vivir una aventura sin precedentes.",
+    "imagen": "https://image.tmdb.org/t/p/w780/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1_g7LycX-AOSRax6xloKdpRTgvq7bYeQF/view?usp=sharing"
+  },
+  {
+    "tmdbId": 1731694,
+    "tituloOriginal": "LEGO Star Wars: The Mandalorian",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
     "year": "2026",
     "fechaEstreno": "2026-09-02",
     "rating": "6.6",
@@ -4489,19 +4274,17 @@
         "rating": "7.5"
       }
     ],
-    "tmdbId": 1731694,
-    "id": "anim-movie-1731694"
-  },
-  {
-    "titulo": "Minions & Monsters",
-    "tituloOriginal": "Minions & Monsters",
-    "descripcion": "El día de la lavandería se convierte en cosplay cuando un novato de los Minions consigue un asiento en la mesa de algunos jugadores profesionales de juegos de rol. Comenzando como un saco de boxeo para monstruos y un remate para sus compañeros, su perseverancia desbloquea habilidades bárbaras justo a tiempo para salvar el día.",
-    "imagen": "https://image.tmdb.org/t/p/w780/rdir6G2be7ReedR5vZq8yubTwBW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/jQFYc4O0zCwu0uelPQXSM1yE2uK.jpg",
-    "urlDrive": "https://drive.google.com/file/d/1EmRDEJzgt0GwQYpFoWUIfbSIs8kgTcDl/view?usp=drive_link",
-    "urlOkRu": "",
+    "titulo": "LEGO Star Wars: The Mandalorian",
+    "descripcion": "El Mandaloriano y Grogu se unen a sus aliados para celebrar una fiesta épica en homenaje a su heroísmo. Mientras los amigos entretienen al público con relatos de sus aventuras, se cierne sobre ellos la amenaza de unos piratas.",
+    "imagen": "https://image.tmdb.org/t/p/w780/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg",
     "codigo": null,
     "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1YJTsJj3LpuUOCxdZH8RlRhCLQBlphJYo/view?usp=drive_link"
+  },
+  {
+    "tmdbId": 878357,
+    "tituloOriginal": "Minions & Monsters",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jQFYc4O0zCwu0uelPQXSM1yE2uK.jpg",
     "year": "2021",
     "fechaEstreno": "2021-06-11",
     "rating": "6.6",
@@ -4571,7 +4354,11 @@
         "rating": "6.9"
       }
     ],
-    "tmdbId": 878357,
-    "id": "anim-movie-878357"
+    "titulo": "Minions & Monsters",
+    "descripcion": "El día de la lavandería se convierte en cosplay cuando un novato de los Minions consigue un asiento en la mesa de algunos jugadores profesionales de juegos de rol. Comenzando como un saco de boxeo para monstruos y un remate para sus compañeros, su perseverancia desbloquea habilidades bárbaras justo a tiempo para salvar el día.",
+    "imagen": "https://image.tmdb.org/t/p/w780/rdir6G2be7ReedR5vZq8yubTwBW.jpg",
+    "codigo": null,
+    "qualityTag": "",
+    "urlDrive": "https://drive.google.com/file/d/1EmRDEJzgt0GwQYpFoWUIfbSIs8kgTcDl/view?usp=drive_link"
   }
 ]
