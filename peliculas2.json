@@ -1,11 +1,423 @@
 [
   {
+    "titulo": "Secretos",
+    "tituloOriginal": "Secrets",
+    "descripcion": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
+    "imagen": "https://image.tmdb.org/t/p/w780/kqqFIBNNj9UCFsyPpDEpqgv33qu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+    "urlDrive": "",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-11-29",
+    "rating": "7.6",
+    "votos": 18,
+    "runtime": "2h 9min",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "generosTexto": "Suspense, Drama",
+    "clasificacion": "R",
+    "tagline": "",
+    "director": "Ravi L. Bharwani",
+    "guionistas": "Rayya Makarim, Ravi L. Bharwani, Ni Putu Dewi Kharisma Michellia",
+    "reparto": [
+      {
+        "nombre": "Sha Ine Febriyanti",
+        "personaje": "Parni / Indah",
+        "foto": "https://image.tmdb.org/t/p/w185/rMcPuz7ANlSiiiOxL0Y8EGVdeeo.jpg"
+      },
+      {
+        "nombre": "Abimana Aryasatya",
+        "personaje": "Jamal",
+        "foto": "https://image.tmdb.org/t/p/w185/b4ncXBTGaiPS6cof11vKeh3DuFj.jpg"
+      },
+      {
+        "nombre": "Shenina Cinnamon",
+        "personaje": "Riska",
+        "foto": "https://image.tmdb.org/t/p/w185/opQkgz6CbcA4P4A0XprP49qqKDV.jpg"
+      },
+      {
+        "nombre": "Ruth Marini",
+        "personaje": "Darsi",
+        "foto": "https://image.tmdb.org/t/p/w185/mLc3McLQaWeEJSijBA0orbulf0o.jpg"
+      },
+      {
+        "nombre": "Alyssa Abidin",
+        "personaje": "Neneng",
+        "foto": "https://image.tmdb.org/t/p/w185/cICWSRslLOPjQzuvPMXImuCWrTZ.jpg"
+      },
+      {
+        "nombre": "Agnes Naomi",
+        "personaje": "Ulin",
+        "foto": "https://image.tmdb.org/t/p/w185/r3JASCNu3d2tLJmR3mV19jC7303.jpg"
+      },
+      {
+        "nombre": "Mike Lucock",
+        "personaje": "Prostitution Client",
+        "foto": "https://image.tmdb.org/t/p/w185/LtCJOYBn9p8TG6gOHh4GxvKiHi.jpg"
+      },
+      {
+        "nombre": "Nanda Giri",
+        "personaje": "The Plastic-Collecting Granny",
+        "foto": "https://image.tmdb.org/t/p/w185/diNoxnPL83yUuJGIsZIvlcdG9Kv.jpg"
+      },
+      {
+        "nombre": "Aufa Assegaf",
+        "personaje": "Yosa",
+        "foto": "https://image.tmdb.org/t/p/w185/kRM39F0ZBnkP3kqezKrjobS94ql.jpg"
+      },
+      {
+        "nombre": "Nelly Sukma",
+        "personaje": "Tami",
+        "foto": "https://image.tmdb.org/t/p/w185/eWfDKqz6uA5qii0WbMwApMxOxwU.jpg"
+      },
+      {
+        "nombre": "Mio L. Tobing",
+        "personaje": "Oni",
+        "foto": ""
+      },
+      {
+        "nombre": "Violla Georgie",
+        "personaje": "Bartender",
+        "foto": "https://image.tmdb.org/t/p/w185/1R21jP4uEwDA2EeaNJsDnpjoo9q.jpg"
+      }
+    ],
+    "pais": "Indonesia",
+    "idioma": "id",
+    "productoras": "Buddy Buddy Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "revenge, single mother, ex-husband ex-wife relationship, dark past, mother daughter relationship",
+    "similares": [
+      {
+        "titulo": "La chica que lo tenía todo",
+        "poster": "https://image.tmdb.org/t/p/w342/2ktSgto3ORWXZQ9k5g79XsIb7hh.jpg",
+        "year": "2022",
+        "rating": "6.5"
+      },
+      {
+        "titulo": "Una buena mujer es difícil de encontrar",
+        "poster": "https://image.tmdb.org/t/p/w342/kOtaJcxdQw4TMrBw1v4Vql7mFSd.jpg",
+        "year": "2019",
+        "rating": "6.1"
+      },
+      {
+        "titulo": "La máquina infernal",
+        "poster": "https://image.tmdb.org/t/p/w342/7VuQopunJnHKI1xejbdRUyDbP0S.jpg",
+        "year": "2022",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "La quietud",
+        "poster": "https://image.tmdb.org/t/p/w342/gpg0U8cedWfwaAMjacXKOacFlrE.jpg",
+        "year": "2018",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "La casa de cristal",
+        "poster": "https://image.tmdb.org/t/p/w342/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
+        "year": "2006",
+        "rating": "5.8"
+      },
+      {
+        "titulo": "Brimstone. La hija del predicador",
+        "poster": "https://image.tmdb.org/t/p/w342/dIJ126w1eWpbEyIGTF6nWawzQAz.jpg",
+        "year": "2016",
+        "rating": "7.1"
+      }
+    ],
+    "tmdbId": 1616675,
+    "tmdbType": "movie",
+    "runtimeMin": 129,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "El diario de Greg en Navidad: Volando voy",
+    "tituloOriginal": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "descripcion": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
+    "imagen": "https://image.tmdb.org/t/p/w780/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
+    "urlDrive": "",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-12-04",
+    "rating": "6.5",
+    "votos": 16,
+    "runtime": "1h 14min",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "generosTexto": "Animación, Comedia, Familia",
+    "clasificacion": "7",
+    "tagline": "",
+    "director": "Matt Danner, Gino Nichele",
+    "guionistas": "Jeff Kinney",
+    "reparto": [
+      {
+        "nombre": "Jacob Isaac Peterson",
+        "personaje": "Greg (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/bGiyAORidCDzt8Yr7VA9t4hQMC8.jpg"
+      },
+      {
+        "nombre": "Chris Diamantopoulos",
+        "personaje": "Frank (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/oenBtpk0RTId4wacQKYU4cPcq8Z.jpg"
+      },
+      {
+        "nombre": "Erica Cerra",
+        "personaje": "Susan (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/rYhqwCRojp0B9YW4s6izAcOiOwt.jpg"
+      },
+      {
+        "nombre": "Hunter Dillon",
+        "personaje": "Rodrick (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/oyS0TEPIm0dN489rFc2epzZmRxA.jpg"
+      },
+      {
+        "nombre": "Gracen Newton",
+        "personaje": "Manny (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/4qkeWu62o0BxrYsRh147eIcQfZ5.jpg"
+      },
+      {
+        "nombre": "Jude Zarzaur",
+        "personaje": "Rowley (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/woZWdFfPQC4Z0l9Yg8TaoS40FTo.jpg"
+      },
+      {
+        "nombre": "Fred Armisen",
+        "personaje": "Director of Fun (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
+      },
+      {
+        "nombre": "Beau Bridges",
+        "personaje": "Captain Stubbard (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/Aiezvt0Uj2Ka9QVW3GvuRLkNS2V.jpg"
+      },
+      {
+        "nombre": "Raji Ahsan",
+        "personaje": "Security Guard 2 / Golfer 2 / Additional Voices (voice)",
+        "foto": ""
+      },
+      {
+        "nombre": "Krizia Bajos",
+        "personaje": "DJ Wildside (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/hwnM4tl3pFx5nF3AbSLRkvxVJaE.jpg"
+      },
+      {
+        "nombre": "Dee Bradley Baker",
+        "personaje": "Monkey (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
+      },
+      {
+        "nombre": "Eric Bauza",
+        "personaje": "Young Father / Additional Voices (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg"
+      }
+    ],
+    "pais": "United States, Canada",
+    "idioma": "en",
+    "productoras": "Bardel Entertainment, Walt Disney Pictures",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "https://www.youtube.com/watch?v=EHTVP7ifMzc",
+    "coleccion": "El diario de Greg (Colección)",
+    "keywords": "hotel, island, airport, based on novel or book, hurricane, sequel, resort, family vacation, based on children's book, monkey, jellyfish, christmas, plane",
+    "similares": [
+      {
+        "titulo": "El diario de Greg: ¡Esto es el colmo!",
+        "poster": "https://image.tmdb.org/t/p/w342/xg6hPJGl130XkJgwWpBagMHojWz.jpg",
+        "year": "2025",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Los Proud, la película",
+        "poster": "https://image.tmdb.org/t/p/w342/8FDor3zYzCaE2Cetue0XaRcmejr.jpg",
+        "year": "2005",
+        "rating": "5.8"
+      },
+      {
+        "titulo": "Una nueva historia de Navidad",
+        "poster": "https://image.tmdb.org/t/p/w342/yFuMiYckriSGykmshy3o6n0thOq.jpg",
+        "year": "2022",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Feliz Mini-Bat-Navidad",
+        "poster": "https://image.tmdb.org/t/p/w342/9TIuqkEdEZtEpLMSC6JZ5wWEbR3.jpg",
+        "year": "2023",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "El diario de Greg en Navidad: Atrapados en la nieve",
+        "poster": "https://image.tmdb.org/t/p/w342/aZ7HhJVOJqoHMez57ST20mb66Ev.jpg",
+        "year": "2023",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Los Rugrats: Vacaciones salvajes",
+        "poster": "https://image.tmdb.org/t/p/w342/bTCpduT2VDIbsxImhR7NpKoC3Mf.jpg",
+        "year": "2003",
+        "rating": "6.4"
+      }
+    ],
+    "tmdbId": 1519780,
+    "tmdbType": "movie",
+    "runtimeMin": 74,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Las locuras de mi novia feminista",
+    "tituloOriginal": "僕の狂ったフェミ彼女",
+    "descripcion": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
+    "imagen": "https://image.tmdb.org/t/p/w780/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1vQkpd9-35KVURVY_dROJftoyO8797n1x/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-12-03",
+    "rating": "6.4",
+    "votos": 16,
+    "runtime": "1h 39min",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "generosTexto": "Romance, Comedia",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "小林啓一",
+    "guionistas": "小林啓一",
+    "reparto": [
+      {
+        "nombre": "永野芽郁",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/893SAXBQMOVlbndicIE5o0RlmsR.jpg"
+      },
+      {
+        "nombre": "木戸大聖",
+        "personaje": "Haruki",
+        "foto": "https://image.tmdb.org/t/p/w185/biKmbMevTPbIWjF9VBq2dMO8rcl.jpg"
+      },
+      {
+        "nombre": "戸塚純貴",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/52FABffTBlqXQJclmiai4dudwQ1.jpg"
+      },
+      {
+        "nombre": "野波麻帆",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/uIwdESy1OgHnP1Onu7mb6XsF4n1.jpg"
+      },
+      {
+        "nombre": "田中壮太郎",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/tabk2ZssWEzGwRovPRKnFek4sKY.jpg"
+      },
+      {
+        "nombre": "今野浩喜",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/lkVY8SGQ4LviNHzWGVnEiVtJ6Aw.jpg"
+      },
+      {
+        "nombre": "比嘉愛未",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/i9AUqA0z9OeAkLNvkvAIXwUdAXN.jpg"
+      },
+      {
+        "nombre": "麻生祐未",
+        "personaje": "",
+        "foto": "https://image.tmdb.org/t/p/w185/d6vyAvyu3RJ0lmZjMTi2fFTnkhD.jpg"
+      },
+      {
+        "nombre": "Asuka Saito",
+        "personaje": "Haruka",
+        "foto": "https://image.tmdb.org/t/p/w185/2sOZRKPNqKAazTsFzzqJtna7Fnz.jpg"
+      }
+    ],
+    "pais": "Japan",
+    "idioma": "ja",
+    "productoras": "AOI Pro., Netflix",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "based on novel or book, ex-girlfriend, feminism, romcom, relationship, first love, clash of values",
+    "similares": [
+      {
+        "titulo": "La Meta es el Amor",
+        "poster": "https://image.tmdb.org/t/p/w342/eZRbRa0q9rKkPe0gfJ2a0NhygBX.jpg",
+        "year": "2026",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Mi primer beso 2",
+        "poster": "https://image.tmdb.org/t/p/w342/cwCR4d9sB98eeiXr76K0wpJsKhk.jpg",
+        "year": "2020",
+        "rating": "7.6"
+      },
+      {
+        "titulo": "Chasing Papi",
+        "poster": "https://image.tmdb.org/t/p/w342/7nljGY0WATlvzXyEu0h8TIRw8d1.jpg",
+        "year": "2003",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Cruzando la calle",
+        "poster": "https://image.tmdb.org/t/p/w342/62GF6vgxIvEpSPrH0WXHtCHm3zB.jpg",
+        "year": "1988",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Tu casa o la mía",
+        "poster": "https://image.tmdb.org/t/p/w342/a5xp3UCaIluSt0fpUQUiJ39EnM1.jpg",
+        "year": "2023",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Boot Camp",
+        "poster": "https://image.tmdb.org/t/p/w342/2OcKL5OkT84j1AK3kdS3NpLtpL1.jpg",
+        "year": "2024",
+        "rating": "6.0"
+      }
+    ],
+    "tmdbId": 1591961,
+    "tmdbType": "movie",
+    "runtimeMin": 99,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
     "titulo": "En busca del saco mágico",
     "tituloOriginal": "The Man with the Bag",
     "descripcion": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
     "imagen": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/iZ7ZZ5gbZRKJpHQsLSAigov3ItI.jpg",
-    "urlDrive": "https://drive.google.com/file/d/15QfO7JykzmFyV55qjfHQHO-mxtuXj2xA/view?usp=sharing",
+    "urlDrive": "https://drive.google.com/file/d/1y56k_iwMxxCA4R_h9rjpD2DrPg1JwAE2/view?usp=sharing",
     "urlOkRu": "",
     "codigo": null,
     "qualityTag": "",
@@ -141,7 +553,7 @@
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": false
+    "navidad": true
   },
   {
     "titulo": "Holiday Ever After: Un deseo de Navidad en Disney",
@@ -284,7 +696,7 @@
     "numeroTemporadas": 0,
     "numeroEpisodios": 0,
     "temporadasTmdb": [],
-    "navidad": false
+    "navidad": true
   },
   {
     "titulo": "La caída de la ballena",
