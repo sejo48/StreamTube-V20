@@ -1,11 +1,569 @@
 [
   {
+    "titulo": "Viene y va",
+    "tituloOriginal": "In Waves",
+    "descripcion": "En Los Ángeles, AJ, un adolescente tímido, conoce a Kristen. Ella vive para el surf; a él le encanta el skateboarding y dibujar. Se enamoran locamente y un futuro feliz parece estar a su alcance. Pero todo cambia cuando Kristen se enfrenta a una repentina enfermedad. Juntos, afrontan la adversidad, impulsados por la fuerza de su amor, sus amigos y su nueva pasión compartida por el surf y el océano.",
+    "imagen": "https://image.tmdb.org/t/p/w780/8GbJI7aJAAStbbcK24JZPe0ptHU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1fGkst7mWNHYLAROhKkBVm4dWf7bVdxMN/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-07-01",
+    "rating": "7.3",
+    "votos": 45,
+    "runtime": "1h 31min",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Romance"
+    ],
+    "generosTexto": "Animación, Drama, Romance",
+    "clasificacion": "",
+    "tagline": "",
+    "director": "Phuong Mai Nguyen",
+    "guionistas": "Samuel Doux, Fanny Burdino",
+    "reparto": [
+      {
+        "nombre": "Rio Vega",
+        "personaje": "AJ (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/lpYtXVBSVVvnLOgu2Fu2RWV99gl.jpg"
+      },
+      {
+        "nombre": "Lyna Khoudri",
+        "personaje": "Kristen (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/jYnaHKrATeLl4GMlvhTDazkIr5o.jpg"
+      },
+      {
+        "nombre": "Paul Kircher",
+        "personaje": "Eon (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/13tZrN9FfyNLosr9M4TszzUaGC3.jpg"
+      },
+      {
+        "nombre": "Birane Ba",
+        "personaje": "Francisco (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/qGyxGJWINhKSStB3kbFQ3sJK7Zb.jpg"
+      },
+      {
+        "nombre": "Gauthier Battoue",
+        "personaje": "Jeff (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/3PooWwDmyJMF5wP8LLajgWs4lwB.jpg"
+      },
+      {
+        "nombre": "Taiana Tully",
+        "personaje": "La princesse hawaienne (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/86qoudZZAgrmZaVuze4Vk7ykRWT.jpg"
+      },
+      {
+        "nombre": "Eric Daries",
+        "personaje": "Le Père d'AJ / Le Commentateur (voice)",
+        "foto": ""
+      },
+      {
+        "nombre": "Amélia Ewu",
+        "personaje": "L'infirmière / L'amie de Kristen (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/f6TkXVZTU8Rfs32GhLwvDtvC9AW.jpg"
+      },
+      {
+        "nombre": "Céline Ronté",
+        "personaje": "La prof de dessin (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/eXJzZFEA6uywzcmDGH4OpLtPd19.jpg"
+      },
+      {
+        "nombre": "Clara Soares",
+        "personaje": "Yvette (voice)",
+        "foto": "https://image.tmdb.org/t/p/w185/nPBty1OeKBVbM5EDWmwPHQpmY9Z.jpg"
+      },
+      {
+        "nombre": "Marites Francisco",
+        "personaje": "La Mère de Kristen (voice)",
+        "foto": ""
+      },
+      {
+        "nombre": "Ethel Houbiers",
+        "personaje": "La Mère de Francisco (voice)",
+        "foto": ""
+      }
+    ],
+    "pais": "France, Belgium, United States",
+    "idioma": "fr",
+    "productoras": "Silex Films, Panique!, Charades, France 3 Cinéma, Anonymous Content, Gao Shan Pictures",
+    "presupuesto": 7000000,
+    "recaudacion": 1053403,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "surfing, skateboarding, sports, terminal illness, cancer, teenage girl, los angeles, california, drawing, based on memoir or autobiography, teenage boy, based on graphic novel, first love, adult animation, nostalgic, southern california, somber, reflective, bittersweet, inspirational, romantic drama, understated, critically acclaimed, romantic, empathetic, tragic, biographical drama, hawaiian, enduring love, teen romance, visually striking, teen",
+    "similares": [
+      {
+        "titulo": "Shelter",
+        "poster": "https://image.tmdb.org/t/p/w342/eYA8KiSnIAbxtoIgg4lpZjB0dfz.jpg",
+        "year": "2007",
+        "rating": "7.8"
+      },
+      {
+        "titulo": "Un beso y una lágrima",
+        "poster": "https://image.tmdb.org/t/p/w342/kdUvwIJFKTMZY1q7RUAmLeHtWtf.jpg",
+        "year": "2017",
+        "rating": "7.3"
+      },
+      {
+        "titulo": "Keith",
+        "poster": "https://image.tmdb.org/t/p/w342/P9WAFA0yM7eqoxF7cSdOtPsYX3.jpg",
+        "year": "2008",
+        "rating": "7.0"
+      },
+      {
+        "titulo": "El lago azul: El despertar",
+        "poster": "https://image.tmdb.org/t/p/w342/9qiDFSGtMJL6nyOL6KGgEz2xsm8.jpg",
+        "year": "2012",
+        "rating": "6.4"
+      },
+      {
+        "titulo": "Justicia poética",
+        "poster": "https://image.tmdb.org/t/p/w342/pzuiXxEplA8TiyfLB1cHfS9NddY.jpg",
+        "year": "1993",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Invierno, primavera, verano, otoño",
+        "poster": "https://image.tmdb.org/t/p/w342/forUEJ4mqQek2vBg3IwRgqXcyHk.jpg",
+        "year": "2024",
+        "rating": "7.3"
+      }
+    ],
+    "tmdbId": 947502,
+    "tmdbType": "movie",
+    "runtimeMin": 91,
+    "homepage": "https://www.netflix.com/mx/title/82946622",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Un mal día",
+    "tituloOriginal": "Bad Day",
+    "descripcion": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+    "imagen": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "urlDrive": "https://drive.google.com/file/d/11BVKizSk2EOfqz2-fgsmgLtoj_xpQpdB/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-12-11",
+    "rating": "6.2",
+    "votos": 109,
+    "runtime": "1h 43min",
+    "genres": [
+      "Comedia"
+    ],
+    "generosTexto": "Comedia",
+    "clasificacion": "PG-13",
+    "tagline": "\"Una pequeña promesa. Un muy mal día\"",
+    "director": "Jake Szymanski",
+    "guionistas": "Laura Solon",
+    "reparto": [
+      {
+        "nombre": "Cameron Diaz",
+        "personaje": "Joy",
+        "foto": "https://image.tmdb.org/t/p/w185/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+      },
+      {
+        "nombre": "Rhenzy Feliz",
+        "personaje": "Casey",
+        "foto": "https://image.tmdb.org/t/p/w185/b2Ba7MLybozIRdvZquimRGOHE0V.jpg"
+      },
+      {
+        "nombre": "Danielle Brooks",
+        "personaje": "Detective Jackson",
+        "foto": "https://image.tmdb.org/t/p/w185/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg"
+      },
+      {
+        "nombre": "Jessica Belkin",
+        "personaje": "Bella",
+        "foto": "https://image.tmdb.org/t/p/w185/9pc0dsKKRJ8CzHB6aA5WVAP8cwT.jpg"
+      },
+      {
+        "nombre": "Ed O'Neill",
+        "personaje": "Henry",
+        "foto": "https://image.tmdb.org/t/p/w185/4RrxSno3UEtGWuMm4yJoaFzckpL.jpg"
+      },
+      {
+        "nombre": "John Higgins",
+        "personaje": "Detective Madewell",
+        "foto": "https://image.tmdb.org/t/p/w185/nr8XrAlXP9yaQyFJaZ7E8VdnFE5.jpg"
+      },
+      {
+        "nombre": "Emma Pearson",
+        "personaje": "Katie",
+        "foto": "https://image.tmdb.org/t/p/w185/rBo4zxPzSHlyv9Yu92soZWFpOxb.jpg"
+      },
+      {
+        "nombre": "Ben Schwartz",
+        "personaje": "Ed Crombie",
+        "foto": "https://image.tmdb.org/t/p/w185/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
+      },
+      {
+        "nombre": "Ayden Mayeri",
+        "personaje": "Brianna",
+        "foto": "https://image.tmdb.org/t/p/w185/flGkyVFmK5HFFuk7PBCmbavZtLl.jpg"
+      },
+      {
+        "nombre": "Rob Corddry",
+        "personaje": "Miles Thomas",
+        "foto": "https://image.tmdb.org/t/p/w185/AjCLr5ZjP6iiP8D6SHQVCZ720nA.jpg"
+      },
+      {
+        "nombre": "Mark Duplass",
+        "personaje": "Andrew",
+        "foto": "https://image.tmdb.org/t/p/w185/lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg"
+      },
+      {
+        "nombre": "Retta",
+        "personaje": "Maria",
+        "foto": "https://image.tmdb.org/t/p/w185/bIo8tjdn48wIPEdcJ0UCqqTzClV.jpg"
+      }
+    ],
+    "pais": "United States",
+    "idioma": "en",
+    "productoras": "Good One",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "duringcreditsstinger, mother daughter relationship, action comedy",
+    "similares": [
+      {
+        "titulo": "Los tres chiflados",
+        "poster": "https://image.tmdb.org/t/p/w342/2rP8vjVp5nx4c9TxVW14jWlffW.jpg",
+        "year": "2012",
+        "rating": "5.8"
+      },
+      {
+        "titulo": "Iliza Shlesinger: Freezing Hot",
+        "poster": "https://image.tmdb.org/t/p/w342/gXuT1R89O9Z07dI9dnEHm2lhODr.jpg",
+        "year": "2015",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Quiero ser un Thunder",
+        "poster": "https://image.tmdb.org/t/p/w342/dlJXGuJJ6geIUfYnjmeH54xQxI4.jpg",
+        "year": "2012",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Agárralo como puedas",
+        "poster": "https://image.tmdb.org/t/p/w342/v8FpKw8mOsHxC0YElkgNNSCzGMl.jpg",
+        "year": "2025",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Mamá a tu medida",
+        "poster": "https://image.tmdb.org/t/p/w342/coR9bSS5xHts2fBLEou1X7XTkXi.jpg",
+        "year": "1994",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "Duplex",
+        "poster": "https://image.tmdb.org/t/p/w342/zOiEUnjC5EvdOmu7L81pwpYXJ3d.jpg",
+        "year": "2003",
+        "rating": "6.1"
+      }
+    ],
+    "tmdbId": 1515392,
+    "tmdbType": "movie",
+    "runtimeMin": 103,
+    "homepage": "https://www.netflix.com/es/title/81481306",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "The Whistler",
+    "tituloOriginal": "The Whistler",
+    "descripcion": "",
+    "imagen": "https://image.tmdb.org/t/p/w780/koUQCjkTUAS29V9jBUrOeaUBy1U.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg",
+    "urlDrive": "https://drive.google.com/file/d/10hT8jCvj2rUathbTiAg5H6cx9yGjWFU0/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-09-24",
+    "rating": "5.0",
+    "votos": 12,
+    "runtime": "1h 37min",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Suspense"
+    ],
+    "generosTexto": "Misterio, Terror, Suspense",
+    "clasificacion": "R",
+    "tagline": "",
+    "director": "Diego Velasco",
+    "guionistas": "Esteban Orozco, Diego Velasco, Carolina Paiz",
+    "reparto": [
+      {
+        "nombre": "Juan Pablo Raba",
+        "personaje": "Sebastian Castillo",
+        "foto": "https://image.tmdb.org/t/p/w185/xXgB3pOpYWs8NlePS0QrRiYV5FD.jpg"
+      },
+      {
+        "nombre": "Diane Guerrero",
+        "personaje": "Nicole Castillo",
+        "foto": "https://image.tmdb.org/t/p/w185/suyRRuMIjBdAzTxdFM7U9zHMPTv.jpg"
+      },
+      {
+        "nombre": "Indhira Serrano",
+        "personaje": "Petra",
+        "foto": "https://image.tmdb.org/t/p/w185/hYGrSMno8SqxKRCsvyoFcqxbobQ.jpg"
+      },
+      {
+        "nombre": "Laureano Olivares",
+        "personaje": "Laureano Silverio Moré",
+        "foto": "https://image.tmdb.org/t/p/w185/lIYm1xdL2MqGUiT8pW2UEqvkzo0.jpg"
+      },
+      {
+        "nombre": "Laura Sofía Domínguez",
+        "personaje": "Greisy Moré",
+        "foto": "https://image.tmdb.org/t/p/w185/d7qOesTsJTtulTFvgb2rtIy6Ctm.jpg"
+      },
+      {
+        "nombre": "Diego Landaeta",
+        "personaje": "Nixon",
+        "foto": "https://image.tmdb.org/t/p/w185/hdDMEsqkJ60U8MptTrd5XtHE2cT.jpg"
+      },
+      {
+        "nombre": "Carlos Velasquez",
+        "personaje": "Aroa",
+        "foto": ""
+      },
+      {
+        "nombre": "Norberto Rivera",
+        "personaje": "Ruben",
+        "foto": "https://image.tmdb.org/t/p/w185/nPirmXU1CqCTOM3hfxOM7LravtB.jpg"
+      },
+      {
+        "nombre": "Ernesto Campos",
+        "personaje": "Dario",
+        "foto": "https://image.tmdb.org/t/p/w185/uTplfSfVsKxQ7CgBO6tay0lYdnk.jpg"
+      },
+      {
+        "nombre": "Rodrigo Valencia",
+        "personaje": "Erwin",
+        "foto": ""
+      }
+    ],
+    "pais": "Venezuela, United States, Colombia",
+    "idioma": "en",
+    "productoras": "Hideout Pictures, Open Studios, 64A Films, Sundance Institute",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "",
+    "similares": [
+      {
+        "titulo": "Efecto nocebo",
+        "poster": "https://image.tmdb.org/t/p/w342/bdjdZPgCRFqa0cgXLz8mDsUtiqP.jpg",
+        "year": "2022",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "Todos los demonios están aquí",
+        "poster": "https://image.tmdb.org/t/p/w342/8lnJCtcDkFnyWLqC4qL45ZbtYfh.jpg",
+        "year": "2025",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Más allá del arco iris",
+        "poster": "https://image.tmdb.org/t/p/w342/kwzfY89HJURA2bNWN0iz3Wt0U0w.jpg",
+        "year": "1989",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "La casa del caracol",
+        "poster": "https://image.tmdb.org/t/p/w342/eVOtyEwQMXLTvjI6lWmjv3sbORp.jpg",
+        "year": "2021",
+        "rating": "5.9"
+      },
+      {
+        "titulo": "La mujer dormida",
+        "poster": "https://image.tmdb.org/t/p/w342/iUi9cgPUv0Mellt8eARSCK7lVzK.jpg",
+        "year": "2024",
+        "rating": "6.2"
+      },
+      {
+        "titulo": "Legiones",
+        "poster": "https://image.tmdb.org/t/p/w342/bjensvHWkOHtBO114A8sXxji1gu.jpg",
+        "year": "2022",
+        "rating": "6.6"
+      }
+    ],
+    "tmdbId": 1280300,
+    "tmdbType": "movie",
+    "runtimeMin": 97,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
+    "titulo": "Las chicas no lloran",
+    "tituloOriginal": "Big Girls Don't Cry",
+    "descripcion": "En un pueblo de Nueva Zelanda en 2006, una chica de 14 años lucha por parecer mayor mientras lidia con sus sentimientos. La llegada de su hermana y su amiga Freya despierta en Sid una búsqueda de autoconocimiento en medio de fiestas y amistades.",
+    "imagen": "https://image.tmdb.org/t/p/w780/gqF1aeQb2NuX1r5JPmX66HI4J2L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
+    "urlDrive": "https://drive.google.com/file/d/1z_PuWirxdqvH9ScFoRk2OILarA6n1EBO/view?usp=sharing",
+    "urlOkRu": "",
+    "codigo": null,
+    "qualityTag": "",
+    "year": "2026",
+    "fechaEstreno": "2026-10-08",
+    "rating": "6.0",
+    "votos": 4,
+    "runtime": "1h 40min",
+    "genres": [
+      "Drama"
+    ],
+    "generosTexto": "Drama",
+    "clasificacion": "",
+    "tagline": "\"Crecer no siempre es lo que esperas.\"",
+    "director": "Paloma Schneideman",
+    "guionistas": "Paloma Schneideman",
+    "reparto": [
+      {
+        "nombre": "Ani Palmer",
+        "personaje": "Sid",
+        "foto": ""
+      },
+      {
+        "nombre": "Rain Spencer",
+        "personaje": "Freya",
+        "foto": "https://image.tmdb.org/t/p/w185/1gb8I7otyQAfCGnAOgnN7vnRaHj.jpg"
+      },
+      {
+        "nombre": "Noah Taylor",
+        "personaje": "Leo",
+        "foto": "https://image.tmdb.org/t/p/w185/a9VuohmpqbvcYflOpi0F3ck8L2j.jpg"
+      },
+      {
+        "nombre": "Tara Canton",
+        "personaje": "Adele",
+        "foto": "https://image.tmdb.org/t/p/w185/1KvSXqy8sQ3nNSCpf3kbSHNrkUL.jpg"
+      },
+      {
+        "nombre": "Beatrix Wolfe",
+        "personaje": "Lana",
+        "foto": ""
+      },
+      {
+        "nombre": "Miriama McDowell",
+        "personaje": "Lisa",
+        "foto": "https://image.tmdb.org/t/p/w185/sFuzG9IprUI7nAOosOl6B8hD7ZB.jpg"
+      },
+      {
+        "nombre": "Ngataitangirua Hita",
+        "personaje": "Tia",
+        "foto": ""
+      },
+      {
+        "nombre": "Sophia Kirkwood-Smith",
+        "personaje": "Stevie",
+        "foto": ""
+      },
+      {
+        "nombre": "Ian Blackburn",
+        "personaje": "Kyle",
+        "foto": "https://image.tmdb.org/t/p/w185/gc6KzZTn6YHkWQt872TCSSgkAFa.jpg"
+      },
+      {
+        "nombre": "Emile Boyle",
+        "personaje": "Andy",
+        "foto": ""
+      },
+      {
+        "nombre": "Caleb Cameron-Lee",
+        "personaje": "Willy",
+        "foto": ""
+      },
+      {
+        "nombre": "Poroaki Merritt-McDonald",
+        "personaje": "Diggy",
+        "foto": "https://image.tmdb.org/t/p/w185/qvZWZfOBgSkft9XhRyYCrp0a5x1.jpg"
+      }
+    ],
+    "pais": "New Zealand",
+    "idioma": "en",
+    "productoras": "POP Film, Tomorrow, Rain, New Zealand Film Commission, Madman Entertainment",
+    "presupuesto": 0,
+    "recaudacion": 0,
+    "trailerUrl": "",
+    "coleccion": "",
+    "keywords": "lgbt",
+    "similares": [
+      {
+        "titulo": "La extraordinaria vida de Eleanor",
+        "poster": "https://image.tmdb.org/t/p/w342/tFb41ptaiwrfXM2h93F5mbVwaP9.jpg",
+        "year": "2025",
+        "rating": "6.8"
+      },
+      {
+        "titulo": "Port Authority",
+        "poster": "https://image.tmdb.org/t/p/w342/SXkZMR3zue7FeOvsLGVeQq2z0R.jpg",
+        "year": "2019",
+        "rating": "6.0"
+      },
+      {
+        "titulo": "El último asalto",
+        "poster": "https://image.tmdb.org/t/p/w342/2n91KBXWnUCPomTWR5HoODgUta8.jpg",
+        "year": "2007",
+        "rating": "6.3"
+      },
+      {
+        "titulo": "Tigertail",
+        "poster": "https://image.tmdb.org/t/p/w342/416Pzzz2xzkSEOdiGMz1EOrKcBm.jpg",
+        "year": "2020",
+        "rating": "6.7"
+      },
+      {
+        "titulo": "Siempre estoy sola",
+        "poster": "https://image.tmdb.org/t/p/w342/5julfooBr6TgRVwNvnzYsXiGtmS.jpg",
+        "year": "1964",
+        "rating": "6.6"
+      },
+      {
+        "titulo": "Bobby Jones, la carrera de un genio",
+        "poster": "https://image.tmdb.org/t/p/w342/i7xxL3K6I3kKTAMO4rMo90mfzQO.jpg",
+        "year": "2004",
+        "rating": "5.9"
+      }
+    ],
+    "tmdbId": 1477963,
+    "tmdbType": "movie",
+    "runtimeMin": 100,
+    "homepage": "",
+    "creadores": [],
+    "numeroTemporadas": 0,
+    "numeroEpisodios": 0,
+    "temporadasTmdb": [],
+    "navidad": false
+  },
+  {
     "titulo": "Secretos",
     "tituloOriginal": "Secrets",
     "descripcion": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
     "imagen": "https://image.tmdb.org/t/p/w780/kqqFIBNNj9UCFsyPpDEpqgv33qu.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
-    "urlDrive": "",
+    "urlDrive": "https://drive.google.com/file/d/1Y48rSmut2-Q4cHEOdTxP_fr_V0wLPzeT/view?usp=sharing",
     "urlOkRu": "",
     "codigo": null,
     "qualityTag": "",
@@ -147,7 +705,7 @@
     "descripcion": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
     "imagen": "https://image.tmdb.org/t/p/w780/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-    "urlDrive": "",
+    "urlDrive": "https://drive.google.com/file/d/1BPinBrZCG5U6GmN95h6VMvnC6hPrOUGA/view?usp=sharing",
     "urlOkRu": "",
     "codigo": null,
     "qualityTag": "",
