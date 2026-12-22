@@ -397,7 +397,7 @@
 
   import { createOpeningRecorder } from './app-openings.js';
   import { verifyDeviceAccess } from './device-access.js';
-  import { createWebAnalytics } from './web-analytics.js';
+  import { createWebAnalytics } from './web-analytics.js?v=20261222-1';
 
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
@@ -1361,7 +1361,7 @@
                 const syncPlayback = () => {
                     const analytics = window.boxplayWebAnalytics;
                     if (!analytics) return;
-                    const isMoviePlayer = isPlaying && selectedItem && !['tv', 'radio'].includes(selectedItem.type);
+                    const isMoviePlayer = isPlaying && !isLocked && selectedItem && !['tv', 'radio'].includes(selectedItem.type);
                     if (!isMoviePlayer) {
                         analytics.setPlayback(null);
                         return;
@@ -1376,7 +1376,7 @@
                 syncPlayback();
                 window.addEventListener('boxplay-analytics-ready', syncPlayback);
                 return () => window.removeEventListener('boxplay-analytics-ready', syncPlayback);
-            }, [isPlaying, selectedItem, selectedEpisode]);
+            }, [isPlaying, isLocked, selectedItem, selectedEpisode]);
             const [detailTab, setDetailTab] = useState('info');
             const episodesSectionRef = useRef(null);
             const [episodeNavigation, setEpisodeNavigation] = useState(0);
