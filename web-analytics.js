@@ -174,6 +174,13 @@ export function createWebAnalytics({ db, doc, setDoc }) {
         timer = setInterval(heartbeat, 30000);
         document.addEventListener('visibilitychange', onVisibilityChange);
         window.addEventListener('pagehide', onPageHide);
+        window.addEventListener('pageshow', onPageShow);
+    }
+
+    function onPageShow() {
+        if (!started || timer) return;
+        heartbeat();
+        timer = setInterval(heartbeat, 30000);
     }
 
     function onVisibilityChange() {
