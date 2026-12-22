@@ -397,10 +397,14 @@
 
   import { createOpeningRecorder } from './app-openings.js';
   import { verifyDeviceAccess } from './device-access.js';
+  import { createWebAnalytics } from './web-analytics.js';
 
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
   window.registrarAperturaBoxplay = createOpeningRecorder({ db, doc, setDoc });
+  window.boxplayWebAnalytics = createWebAnalytics({ db, doc, setDoc });
+  window.boxplayWebAnalytics.start();
+  window.dispatchEvent(new Event('boxplay-analytics-ready'));
 
   // Diagnóstico interno: no mostrar avisos técnicos a los espectadores.
   window.mostrarDiagnosticoPresencia = function(mensaje, error = false) {
@@ -966,9 +970,18 @@
                     if (isHls && v.canPlayType('application/vnd.apple.mpegurl')) v.src = url;
                 }
                 const onError = () => setMessage('No se pudo reproducir el archivo.');
+                const onPlay = () => window.boxplayWebAnalytics?.setPlaybackStatus('playing');
+                const onPause = () => window.boxplayWebAnalytics?.setPlaybackStatus(v.ended ? 'ended' : 'paused');
+                const onEnded = () => window.boxplayWebAnalytics?.setPlaybackStatus('ended');
                 v.addEventListener('error', onError);
+                v.addEventListener('play', onPlay);
+                v.addEventListener('pause', onPause);
+                v.addEventListener('ended', onEnded);
                 return () => {
                     v.removeEventListener('error', onError);
+                    v.removeEventListener('play', onPlay);
+                    v.removeEventListener('pause', onPause);
+                    v.removeEventListener('ended', onEnded);
                     if (hls) hls.destroy();
                     hlsRef.current = null;
                     v.pause();
@@ -1344,6 +1357,26 @@
             const [selectedEpisode, setSelectedEpisode] = useState(null);
             const [isLocked, setIsLocked] = useState(false); 
             const [isPlaying, setIsPlaying] = useState(false);
+            useEffect(() => {
+                const syncPlayback = () => {
+                    const analytics = window.boxplayWebAnalytics;
+                    if (!analytics) return;
+                    const isMoviePlayer = isPlaying && selectedItem && !['tv', 'radio'].includes(selectedItem.type);
+                    if (!isMoviePlayer) {
+                        analytics.setPlayback(null);
+                        return;
+                    }
+                    analytics.setPlayback({
+                        id: selectedItem.id || selectedItem.title,
+                        title: selectedItem.title || selectedItem.titulo || selectedItem.name,
+                        episodeTitle: selectedEpisode?.title || selectedEpisode?.name || '',
+                        type: selectedItem.type
+                    });
+                };
+                syncPlayback();
+                window.addEventListener('boxplay-analytics-ready', syncPlayback);
+                return () => window.removeEventListener('boxplay-analytics-ready', syncPlayback);
+            }, [isPlaying, selectedItem, selectedEpisode]);
             const [detailTab, setDetailTab] = useState('info');
             const episodesSectionRef = useRef(null);
             const [episodeNavigation, setEpisodeNavigation] = useState(0);
