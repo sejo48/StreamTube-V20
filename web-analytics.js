@@ -106,6 +106,7 @@ export function createWebAnalytics({ db, doc, setDoc }) {
     let started = false;
     let heartbeatPending = false;
     let lastVisitDay = '';
+    let visitOpenedAtMs = Date.now();
 
     const presenceRef = doc(db, 'presencia', 'web_' + sessionId);
 
@@ -117,31 +118,21 @@ export function createWebAnalytics({ db, doc, setDoc }) {
             const stamp = Date.now();
             const day = getCostaRicaDay(new Date(stamp));
             if (day !== lastVisitDay) {
-                try {
-                    await setDoc(doc(db, 'aperturas', `web_${visitorId}_${day}`), {
-                        email: VISITOR_EMAIL,
-                        deviceId: visitorId,
-                        day,
-                        openedAt: new Date(stamp).toISOString(),
-                        eventType: 'web_visit',
-                        visitorId,
-                        countryName: location.countryName,
-                        countryCode: location.countryCode,
-                        cityName: location.cityName,
-                        regionName: location.regionName,
-                        deviceType,
-                        source: 'web'
-                    }, { merge: true });
-                    lastVisitDay = day;
-                } catch (error) {
-                    console.warn('[BOXPLAYTV analytics] No se pudo guardar la visita:', error?.code || error?.message || error);
-                }
+                lastVisitDay = day;
+                visitOpenedAtMs = stamp;
             }
 
+            // Keep visit counts in the same collection whose writes are already
+            // accepted for live presence. One document per browser tab/session;
+            // the persistent visitorId lets the admin deduplicate tabs/devices.
             try {
                 await setDoc(presenceRef, {
                     email: VISITOR_EMAIL,
                     deviceId: sessionId,
+                    visitorId,
+                    visitDay: day,
+                    visitMonth: day.slice(0, 7),
+                    visitOpenedAtMs,
                     lastSeenMs: stamp,
                     estado: 'online',
                     kind: 'web_visitor',
